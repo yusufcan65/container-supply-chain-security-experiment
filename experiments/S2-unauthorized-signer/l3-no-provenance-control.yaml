@@ -1,0 +1,16 @@
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: l3-no-provenance-control
+  namespace: signature-lab
+  labels:
+    experiment: provenance-verification
+    scenario: s2
+    test: signed-without-provenance
+spec:
+  restartPolicy: Never
+  containers:
+    - name: app
+      image: ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:66af8d9dae722a89e3db7de04ecf5f5fa409a1763908e141de2c1c87de2ba452
+      imagePullPolicy: IfNotPresent
