@@ -3,6 +3,12 @@ name: Trusted Release
 
 on:
   workflow_dispatch:
+    inputs:
+      omit_provenance:
+        description: "Experimental control: sign image without SLSA provenance"
+        required: true
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -41,10 +47,12 @@ jobs:
           context: .
           push: true
           platforms: linux/amd64
+          provenance: ${{ !inputs.omit_provenance }}
+          sbom: false
           build-args: |
-            APP_VERSION=1.0.0
+            APP_VERSION=${{ inputs.omit_provenance && '1.0.0-no-provenance' || '1.0.0' }}
           tags: |
-            ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:release-${{ github.run_id }}-${{ github.run_attempt }}
+            ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ inputs.omit_provenance && 'no-provenance' || 'release' }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Install Cosign
         uses: sigstore/cosign-installer@v4.1.3
@@ -57,6 +65,7 @@ jobs:
           cosign sign --yes "${IMAGE}@${DIGEST}"
 
       - name: Generate signed build provenance
+        if: ${{ !inputs.omit_provenance }}
         uses: actions/attest@v4
         with:
           subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
@@ -68,18 +77,20 @@ jobs:
         env:
           IMAGE: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           DIGEST: ${{ steps.build.outputs.digest }}
+          OMIT_PROVENANCE: ${{ inputs.omit_provenance }}
         run: |
           echo "Repository: ${GITHUB_REPOSITORY}"
           echo "Commit: ${GITHUB_SHA}"
           echo "Workflow: ${GITHUB_WORKFLOW}"
           echo "Run ID: ${GITHUB_RUN_ID}"
           echo "Run attempt: ${GITHUB_RUN_ATTEMPT}"
+          echo "Omit SLSA provenance: ${OMIT_PROVENANCE}"
           echo "Image: ${IMAGE}@${DIGEST}"
 
           {
-            echo "## Trusted release"
-            echo "Commit: \`${GITHUB_SHA}\`"
-            echo "Run ID: \`${GITHUB_RUN_ID}\`"
-            echo "Image: \`${IMAGE}@${DIGEST}\`"
+            echo "## Release build metadata"
+            echo "Commit: ${GITHUB_SHA}"
+            echo "Run ID: ${GITHUB_RUN_ID}"
+            echo "Omit SLSA provenance: ${OMIT_PROVENANCE}"
+            echo "Image: ${IMAGE}@${DIGEST}"
           } >> "$GITHUB_STEP_SUMMARY"
-
