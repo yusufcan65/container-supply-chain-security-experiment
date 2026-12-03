@@ -5,6 +5,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 APP_NAME = "container-security-experiment"
 APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
+SOURCE_BRANCH = "s3-untrusted-source"
 
 
 class RequestHandler(BaseHTTPRequestHandler):
@@ -17,7 +18,8 @@ class RequestHandler(BaseHTTPRequestHandler):
         elif self.path == "/":
             response = {
                 "application": APP_NAME,
-                "version": APP_VERSION
+                "version": APP_VERSION,
+                "source_branch": SOURCE_BRANCH
             }
             status_code = 200
 
