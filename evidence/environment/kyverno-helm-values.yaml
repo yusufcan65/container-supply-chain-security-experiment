@@ -1,0 +1,5 @@
+reportsServer:
+  enabled: true
+upgrade:
+  legacyPolicyCheck:
+    activeDeadlineSeconds: 600

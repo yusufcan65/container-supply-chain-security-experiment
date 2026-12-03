@@ -1,0 +1,6 @@
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+kyverno-admission-controller    1/1     1            1           18m
+kyverno-background-controller   1/1     1            1           18m
+kyverno-cleanup-controller      1/1     1            1           18m
+kyverno-reports-controller      1/1     1            1           18m
+kyverno-reports-server          1/1     1            1           18m
