@@ -1,0 +1,26 @@
+
+Experiment Artifact: Trusted Reference Image
+Date: 2026-12-03
+
+Repository: yusufcan65/container-supply-chain-security-experiment
+Workflow: .github/workflows/release.yml
+Source Ref: refs/heads/main
+Source Commit: e95cea0cfb99a7c2f38635bf0670b8115f415a1a
+
+GitHub Actions Run ID: 47167602856
+Run Attempt: 1
+
+Image:
+ghcr.io/yusufcan65/container-supply-chain-security-experiment
+
+Tag:
+release-47167602856-1
+
+Image Digest:
+sha256:09178470669cc7e8bf57e542e5f49c4073657f8492f875aaa3cb2bcd2b875dc5
+
+Cosign Signature Verification: PASSED
+GitHub API Provenance Verification: PASSED
+GHCR OCI Provenance Verification: PASSED
+
+Kyverno Admission Verification: NOT YET TESTED
