@@ -10,6 +10,15 @@ on:
         type: boolean
         default: false
 
+      source_ref:
+        description: "Source branch for experimental image build"
+        required: true
+        type: choice
+        options:
+          - main
+          - s3-untrusted-source
+        default: main
+
 permissions:
   contents: read
   packages: write
@@ -29,6 +38,13 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_ref }}
+
+      - name: Record checked-out source commit
+        run: |
+          echo "Selected source ref: ${{ inputs.source_ref }}"
+          echo "Checked-out commit: $(git rev-parse HEAD)"
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
