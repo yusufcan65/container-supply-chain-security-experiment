@@ -1,0 +1,19 @@
+
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: s3-unexpected-build
+  namespace: signature-lab
+  labels:
+    experiment: provenance-verification
+    scenario: s3
+    test: unexpected-source-checkout
+
+spec:
+  restartPolicy: Never
+
+  containers:
+    - name: app
+      image: ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:305f6783e741d98f839563ea5700c8e2f7f1f526f633ab079a160e6691774059
+      imagePullPolicy: IfNotPresent
