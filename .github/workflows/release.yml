@@ -56,7 +56,7 @@ jobs:
         run: |
           cosign sign --yes "${IMAGE}@${DIGEST}"
 
-       - name: Generate signed build provenance
+      - name: Generate signed build provenance
         uses: actions/attest@v4
         with:
           subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
@@ -82,3 +82,4 @@ jobs:
             echo "Run ID: \`${GITHUB_RUN_ID}\`"
             echo "Image: \`${IMAGE}@${DIGEST}\`"
           } >> "$GITHUB_STEP_SUMMARY"
+
