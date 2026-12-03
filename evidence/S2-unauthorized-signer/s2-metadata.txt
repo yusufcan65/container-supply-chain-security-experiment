@@ -1,0 +1,53 @@
+
+Scenario: S2 - Unauthorized Signer
+Date: 2026-12-03
+
+Repository:
+yusufcan65/container-supply-chain-security-experiment
+
+Workflow:
+.github/workflows/test-sign.yml
+
+Source Branch:
+refs/heads/main
+
+Source Commit:
+d1395b3ca6dc8a7140f91a468171c93f380960b7
+
+GitHub Actions Run ID:
+47171579592
+
+Run Attempt:
+1
+
+Application Version:
+1.0.0-s2
+
+Image:
+ghcr.io/yusufcan65/container-supply-chain-security-experiment
+
+Image Tag:
+s2-unauthorized-47171579592-1
+
+Image Digest:
+sha256:619096b9dd4937abbbc79189cecd2b76086b005185833aad5502b5b5fdc23ffa
+
+Positive Cosign Verification:
+Expected Identity: test-sign.yml@refs/heads/main
+Result: PASSED
+Exit Code: 0
+
+Negative Cosign Verification:
+Expected Identity: release.yml@refs/heads/main
+Result: REJECTED
+Exit Code: 1
+Reason: Certificate identity mismatch
+
+Kyverno L1 Admission Test:
+NOT YET TESTED
+
+Kyverno L2 Admission Test:
+NOT YET TESTED
+
+Kyverno L3 Admission Test:
+NOT YET TESTED

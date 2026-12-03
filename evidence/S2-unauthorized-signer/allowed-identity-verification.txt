@@ -1,0 +1,8 @@
+
+Verification for ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:619096b9dd4937abbbc79189cecd2b76086b005185833aad5502b5b5fdc23ffa --
+The following checks were performed on each of these signatures:
+  - The cosign claims were validated
+  - Existence of the claims in the transparency log was verified offline
+  - The code-signing certificate was verified using trusted certificate authority certificates
+
+[{"critical":{"identity":{"docker-reference":"ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:619096b9dd4937abbbc79189cecd2b76086b005185833aad5502b5b5fdc23ffa"},"image":{"docker-manifest-digest":"sha256:619096b9dd4937abbbc79189cecd2b76086b005185833aad5502b5b5fdc23ffa"},"type":"https://sigstore.dev/cosign/sign/v1"},"optional":{}}]
