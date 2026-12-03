@@ -1,0 +1,287 @@
+apiVersion: policies.kyverno.io/v1
+kind: NamespacedImageValidatingPolicy
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"policies.kyverno.io/v1","kind":"NamespacedImageValidatingPolicy","metadata":{"annotations":{},"name":"l3-provenance","namespace":"signature-lab"},"spec":{"attestations":[{"intoto":{"type":"https://slsa.dev/provenance/v1"},"name":"slsaProvenance"}],"attestors":[{"cosign":{"keyless":{"identities":[{"issuer":"https://token.actions.githubusercontent.com","subjectRegExp":"^https://github\\.com/yusufcan65/container-supply-chain-security-experiment/\\.github/workflows/release\\.yml@refs/heads/main$"}]}},"name":"githubActions"}],"evaluation":{"background":{"enabled":false}},"failurePolicy":"Fail","matchConstraints":{"resourceRules":[{"apiGroups":[""],"apiVersions":["v1"],"operations":["CREATE"],"resources":["pods"]}]},"matchImageReferences":[{"glob":"ghcr.io/yusufcan65/container-supply-chain-security-experiment*"}],"validationActions":["Deny"],"validationConfigurations":{"mutateDigest":false,"required":true,"verifyDigest":true},"validations":[{"expression":"images.containers.map(image,\n  verifyImageSignatures(image, [attestors.githubActions])\n).all(result, result \u003e 0)","message":"L3: Image signature or signer identity verification failed"},{"expression":"images.containers.map(image,\n  verifyAttestationSignatures(\n    image,\n    attestations.slsaProvenance,\n    [attestors.githubActions]\n  )\n).all(result, result \u003e 0)","message":"L3: SLSA provenance attestation verification failed"},{"expression":"images.containers.map(image,\n  extractPayload(image, attestations.slsaProvenance).predicateType\n    == \"https://slsa.dev/provenance/v1\"\n  \u0026\u0026\n  extractPayload(image, attestations.slsaProvenance)\n    .predicate.buildDefinition.externalParameters.workflow.repository\n    == \"https://github.com/yusufcan65/container-supply-chain-security-experiment\"\n  \u0026\u0026\n  extractPayload(image, attestations.slsaProvenance)\n    .predicate.buildDefinition.externalParameters.workflow.ref\n    == \"refs/heads/main\"\n  \u0026\u0026\n  extractPayload(image, attestations.slsaProvenance)\n    .predicate.buildDefinition.externalParameters.workflow.path\n    == \".github/workflows/release.yml\"\n  \u0026\u0026\n  extractPayload(image, attestations.slsaProvenance)\n    .predicate.runDetails.builder.id\n    == \"https://github.com/yusufcan65/container-supply-chain-security-experiment/.github/workflows/release.yml@refs/heads/main\"\n).all(result, result)","message":"L3: SLSA provenance content does not match trusted build requirements"}],"webhookConfiguration":{"timeoutSeconds":30}}}
+  creationTimestamp: "2026-12-03T21:32:21Z"
+  generation: 1
+  name: l3-provenance
+  namespace: signature-lab
+  resourceVersion: "65673"
+  uid: 644c3825-a21c-409b-bac4-9f80509812a7
+spec:
+  attestations:
+  - intoto:
+      type: https://slsa.dev/provenance/v1
+    name: slsaProvenance
+  attestors:
+  - cosign:
+      keyless:
+        identities:
+        - issuer: https://token.actions.githubusercontent.com
+          subjectRegExp: ^https://github\.com/yusufcan65/container-supply-chain-security-experiment/\.github/workflows/release\.yml@refs/heads/main$
+    name: githubActions
+  evaluation:
+    background:
+      enabled: false
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+    - apiGroups:
+      - ""
+      apiVersions:
+      - v1
+      operations:
+      - CREATE
+      resources:
+      - pods
+  matchImageReferences:
+  - glob: ghcr.io/yusufcan65/container-supply-chain-security-experiment*
+  validationActions:
+  - Deny
+  validationConfigurations:
+    mutateDigest: false
+    required: true
+    verifyDigest: true
+  validations:
+  - expression: |-
+      images.containers.map(image,
+        verifyImageSignatures(image, [attestors.githubActions])
+      ).all(result, result > 0)
+    message: 'L3: Image signature or signer identity verification failed'
+  - expression: |-
+      images.containers.map(image,
+        verifyAttestationSignatures(
+          image,
+          attestations.slsaProvenance,
+          [attestors.githubActions]
+        )
+      ).all(result, result > 0)
+    message: 'L3: SLSA provenance attestation verification failed'
+  - expression: |-
+      images.containers.map(image,
+        extractPayload(image, attestations.slsaProvenance).predicateType
+          == "https://slsa.dev/provenance/v1"
+        &&
+        extractPayload(image, attestations.slsaProvenance)
+          .predicate.buildDefinition.externalParameters.workflow.repository
+          == "https://github.com/yusufcan65/container-supply-chain-security-experiment"
+        &&
+        extractPayload(image, attestations.slsaProvenance)
+          .predicate.buildDefinition.externalParameters.workflow.ref
+          == "refs/heads/main"
+        &&
+        extractPayload(image, attestations.slsaProvenance)
+          .predicate.buildDefinition.externalParameters.workflow.path
+          == ".github/workflows/release.yml"
+        &&
+        extractPayload(image, attestations.slsaProvenance)
+          .predicate.runDetails.builder.id
+          == "https://github.com/yusufcan65/container-supply-chain-security-experiment/.github/workflows/release.yml@refs/heads/main"
+      ).all(result, result)
+    message: 'L3: SLSA provenance content does not match trusted build requirements'
+  webhookConfiguration:
+    timeoutSeconds: 30
+status:
+  autogen:
+    configs:
+      cronjobs:
+        spec:
+          attestations:
+          - intoto:
+              type: https://slsa.dev/provenance/v1
+            name: slsaProvenance
+          attestors:
+          - cosign:
+              keyless:
+                identities:
+                - issuer: https://token.actions.githubusercontent.com
+                  subjectRegExp: ^https://github\.com/yusufcan65/container-supply-chain-security-experiment/\.github/workflows/release\.yml@refs/heads/main$
+            name: githubActions
+          evaluation:
+            background:
+              enabled: false
+          failurePolicy: Fail
+          matchConstraints:
+            resourceRules:
+            - apiGroups:
+              - batch
+              apiVersions:
+              - v1
+              operations:
+              - CREATE
+              resources:
+              - cronjobs
+          matchImageReferences:
+          - glob: ghcr.io/yusufcan65/container-supply-chain-security-experiment*
+          validationActions:
+          - Deny
+          validationConfigurations:
+            mutateDigest: false
+            required: true
+            verifyDigest: true
+          validations:
+          - expression: |-
+              images.containers.map(image,
+                verifyImageSignatures(image, [attestors.githubActions])
+              ).all(result, result > 0)
+            message: 'L3: Image signature or signer identity verification failed'
+          - expression: |-
+              images.containers.map(image,
+                verifyAttestationSignatures(
+                  image,
+                  attestations.slsaProvenance,
+                  [attestors.githubActions]
+                )
+              ).all(result, result > 0)
+            message: 'L3: SLSA provenance attestation verification failed'
+          - expression: |-
+              images.containers.map(image,
+                extractPayload(image, attestations.slsaProvenance).predicateType
+                  == "https://slsa.dev/provenance/v1"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.buildDefinition.externalParameters.workflow.repository
+                  == "https://github.com/yusufcan65/container-supply-chain-security-experiment"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.buildDefinition.externalParameters.workflow.ref
+                  == "refs/heads/main"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.buildDefinition.externalParameters.workflow.path
+                  == ".github/workflows/release.yml"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.runDetails.builder.id
+                  == "https://github.com/yusufcan65/container-supply-chain-security-experiment/.github/workflows/release.yml@refs/heads/main"
+              ).all(result, result)
+            message: 'L3: SLSA provenance content does not match trusted build requirements'
+          webhookConfiguration:
+            timeoutSeconds: 30
+        targets:
+        - group: batch
+          kind: CronJob
+          resource: cronjobs
+          version: v1
+      defaults:
+        spec:
+          attestations:
+          - intoto:
+              type: https://slsa.dev/provenance/v1
+            name: slsaProvenance
+          attestors:
+          - cosign:
+              keyless:
+                identities:
+                - issuer: https://token.actions.githubusercontent.com
+                  subjectRegExp: ^https://github\.com/yusufcan65/container-supply-chain-security-experiment/\.github/workflows/release\.yml@refs/heads/main$
+            name: githubActions
+          evaluation:
+            background:
+              enabled: false
+          failurePolicy: Fail
+          matchConstraints:
+            resourceRules:
+            - apiGroups:
+              - apps
+              apiVersions:
+              - v1
+              operations:
+              - CREATE
+              resources:
+              - daemonsets
+              - deployments
+              - replicasets
+              - statefulsets
+            - apiGroups:
+              - batch
+              apiVersions:
+              - v1
+              operations:
+              - CREATE
+              resources:
+              - jobs
+          matchImageReferences:
+          - glob: ghcr.io/yusufcan65/container-supply-chain-security-experiment*
+          validationActions:
+          - Deny
+          validationConfigurations:
+            mutateDigest: false
+            required: true
+            verifyDigest: true
+          validations:
+          - expression: |-
+              images.containers.map(image,
+                verifyImageSignatures(image, [attestors.githubActions])
+              ).all(result, result > 0)
+            message: 'L3: Image signature or signer identity verification failed'
+          - expression: |-
+              images.containers.map(image,
+                verifyAttestationSignatures(
+                  image,
+                  attestations.slsaProvenance,
+                  [attestors.githubActions]
+                )
+              ).all(result, result > 0)
+            message: 'L3: SLSA provenance attestation verification failed'
+          - expression: |-
+              images.containers.map(image,
+                extractPayload(image, attestations.slsaProvenance).predicateType
+                  == "https://slsa.dev/provenance/v1"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.buildDefinition.externalParameters.workflow.repository
+                  == "https://github.com/yusufcan65/container-supply-chain-security-experiment"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.buildDefinition.externalParameters.workflow.ref
+                  == "refs/heads/main"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.buildDefinition.externalParameters.workflow.path
+                  == ".github/workflows/release.yml"
+                &&
+                extractPayload(image, attestations.slsaProvenance)
+                  .predicate.runDetails.builder.id
+                  == "https://github.com/yusufcan65/container-supply-chain-security-experiment/.github/workflows/release.yml@refs/heads/main"
+              ).all(result, result)
+            message: 'L3: SLSA provenance content does not match trusted build requirements'
+          webhookConfiguration:
+            timeoutSeconds: 30
+        targets:
+        - group: apps
+          kind: DaemonSet
+          resource: daemonsets
+          version: v1
+        - group: apps
+          kind: Deployment
+          resource: deployments
+          version: v1
+        - group: apps
+          kind: ReplicaSet
+          resource: replicasets
+          version: v1
+        - group: apps
+          kind: StatefulSet
+          resource: statefulsets
+          version: v1
+        - group: batch
+          kind: Job
+          resource: jobs
+          version: v1
+  conditionStatus:
+    conditions:
+    - lastTransitionTime: "2026-12-03T21:32:21Z"
+      message: Webhook configured.
+      reason: Succeeded
+      status: "True"
+      type: WebhookConfigured
+    - lastTransitionTime: "2026-12-03T21:32:21Z"
+      message: Background scanning disabled; reporting permissions not required.
+      reason: Succeeded
+      status: "True"
+      type: RBACPermissionsGranted
+    message: ""
+    ready: true
