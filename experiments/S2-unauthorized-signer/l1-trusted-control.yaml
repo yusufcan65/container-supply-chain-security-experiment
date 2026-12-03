@@ -1,0 +1,16 @@
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: l1-trusted-control
+  namespace: signature-lab
+  labels:
+    experiment: signature-verification
+    scenario: s2
+    test: trusted-positive-control
+spec:
+  restartPolicy: Never
+  containers:
+    - name: app
+      image: ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:09178470669cc7e8bf57e542e5f49c4073657f8492f875aaa3cb2bcd2b875dc5
+      imagePullPolicy: IfNotPresent
