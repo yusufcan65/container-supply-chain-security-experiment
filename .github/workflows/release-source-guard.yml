@@ -1,0 +1,129 @@
+
+name: Source-Guarded Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      omit_provenance:
+        description: "Experimental control: sign image without SLSA provenance"
+        required: true
+        type: boolean
+        default: false
+
+      source_ref:
+        description: "Source branch for experimental image build"
+        required: true
+        type: choice
+        options:
+          - main
+          - s3-untrusted-source
+        default: main
+
+permissions:
+  contents: read
+  packages: write
+  id-token: write
+  attestations: write
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+
+jobs:
+  release:
+    name: Build Sign and Attest
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_ref }}
+
+      - name: Record checked-out source commit
+        run: |
+          echo "Selected source ref: ${{ inputs.source_ref }}"
+          echo "Checked-out commit: $(git rev-parse HEAD)"
+
+      - name: Verify source commit integrity
+        shell: bash
+        run: |
+          EXPECTED_COMMIT="${GITHUB_SHA}"
+          ACTUAL_COMMIT="$(git rev-parse HEAD)"
+
+          echo "Expected commit: ${EXPECTED_COMMIT}"
+          echo "Actual checkout commit: ${ACTUAL_COMMIT}"
+
+          if [ "${EXPECTED_COMMIT}" != "${ACTUAL_COMMIT}" ]; then
+            echo "::error::Source integrity verification failed"
+            echo "::error::Checked-out source does not match the workflow commit"
+            exit 1
+          fi
+
+          echo "Source integrity verification passed"
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push image
+        id: build
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          platforms: linux/amd64
+          provenance: ${{ !inputs.omit_provenance }}
+          sbom: false
+          build-args: |
+            APP_VERSION=${{ inputs.omit_provenance && '1.0.0-no-provenance' || '1.0.0' }}
+          tags: |
+            ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ inputs.omit_provenance && 'no-provenance' || 'release' }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Install Cosign
+        uses: sigstore/cosign-installer@v4.1.3
+
+      - name: Sign image by digest
+        env:
+          IMAGE: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          DIGEST: ${{ steps.build.outputs.digest }}
+        run: |
+          cosign sign --yes "${IMAGE}@${DIGEST}"
+
+      - name: Generate signed build provenance
+        if: ${{ !inputs.omit_provenance }}
+        uses: actions/attest@v4
+        with:
+          subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          subject-digest: ${{ steps.build.outputs.digest }}
+          push-to-registry: true
+          create-storage-record: false
+
+      - name: Record release metadata
+        env:
+          IMAGE: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          DIGEST: ${{ steps.build.outputs.digest }}
+          OMIT_PROVENANCE: ${{ inputs.omit_provenance }}
+        run: |
+          echo "Repository: ${GITHUB_REPOSITORY}"
+          echo "Commit: ${GITHUB_SHA}"
+          echo "Workflow: ${GITHUB_WORKFLOW}"
+          echo "Run ID: ${GITHUB_RUN_ID}"
+          echo "Run attempt: ${GITHUB_RUN_ATTEMPT}"
+          echo "Omit SLSA provenance: ${OMIT_PROVENANCE}"
+          echo "Image: ${IMAGE}@${DIGEST}"
+
+          {
+            echo "## Release build metadata"
+            echo "Commit: ${GITHUB_SHA}"
+            echo "Run ID: ${GITHUB_RUN_ID}"
+            echo "Omit SLSA provenance: ${OMIT_PROVENANCE}"
+            echo "Image: ${IMAGE}@${DIGEST}"
+          } >> "$GITHUB_STEP_SUMMARY"
