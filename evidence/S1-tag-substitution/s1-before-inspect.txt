@@ -1,0 +1,15 @@
+Name:      ghcr.io/yusufcan65/container-supply-chain-security-experiment:s1-controlled
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:09178470669cc7e8bf57e542e5f49c4073657f8492f875aaa3cb2bcd2b875dc5
+           
+Manifests: 
+  Name:        ghcr.io/yusufcan65/container-supply-chain-security-experiment:s1-controlled@sha256:2c0a188c39d78b052230728cb813e10f867497bfd652af6baade9d77f340fdc0
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+               
+  Name:        ghcr.io/yusufcan65/container-supply-chain-security-experiment:s1-controlled@sha256:ea176cda89efc14ee91897c98af062c88e70b3427a952267daf7e24b29efbe51
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.digest: sha256:2c0a188c39d78b052230728cb813e10f867497bfd652af6baade9d77f340fdc0
+    vnd.docker.reference.type:   attestation-manifest

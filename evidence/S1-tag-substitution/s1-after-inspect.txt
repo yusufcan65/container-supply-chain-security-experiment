@@ -1,0 +1,3 @@
+Name:      ghcr.io/yusufcan65/container-supply-chain-security-experiment:s1-controlled
+MediaType: application/vnd.oci.image.manifest.v1+json
+Digest:    sha256:dc1babd39fe8ac4069330d7a55687ddcd7f82b8403768baec4bb89aa00240572
