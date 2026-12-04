@@ -1,0 +1,1 @@
+Error from server: error when creating "experiments\\S4-rollback\\s4-previous-release-pod.yaml": admission webhook "nvpol.validate.kyverno.svc-fail" denied the request: Policy s4-approved-digest failed: S4: Image is not the currently approved release digest

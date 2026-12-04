@@ -1,0 +1,16 @@
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: s4-current-release
+  namespace: signature-lab
+  labels:
+    experiment: rollback
+    scenario: s4
+    test: current-release-control
+spec:
+  restartPolicy: Never
+  containers:
+    - name: app
+      image: ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:8c29d96f146fe8715440090ef33f1cc6ed1ab4e70b2699b715040f9073f4fe8b
+      imagePullPolicy: Always

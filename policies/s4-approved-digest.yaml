@@ -1,0 +1,41 @@
+
+apiVersion: policies.kyverno.io/v1
+kind: NamespacedValidatingPolicy
+
+metadata:
+  name: s4-approved-digest
+  namespace: signature-lab
+
+spec:
+  validationActions:
+    - Deny
+
+  failurePolicy: Fail
+
+  evaluation:
+    background:
+      enabled: false
+
+  matchConstraints:
+    resourceRules:
+      - apiGroups:
+          - ""
+        apiVersions:
+          - v1
+        operations:
+          - CREATE
+        resources:
+          - pods
+
+  validations:
+    - expression: >-
+        (
+          object.spec.containers.map(c, c.image)
+          +
+          object.spec.?initContainers.orValue([]).map(c, c.image)
+          +
+          object.spec.?ephemeralContainers.orValue([]).map(c, c.image)
+        ).all(ref,
+          ref == "ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:8c29d96f146fe8715440090ef33f1cc6ed1ab4e70b2699b715040f9073f4fe8b"
+        )
+      message: "S4: Image is not the currently approved release digest"

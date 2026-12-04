@@ -1,0 +1,156 @@
+apiVersion: policies.kyverno.io/v1
+kind: NamespacedValidatingPolicy
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"policies.kyverno.io/v1","kind":"NamespacedValidatingPolicy","metadata":{"annotations":{},"name":"s4-approved-digest","namespace":"signature-lab"},"spec":{"evaluation":{"background":{"enabled":false}},"failurePolicy":"Fail","matchConstraints":{"resourceRules":[{"apiGroups":[""],"apiVersions":["v1"],"operations":["CREATE"],"resources":["pods"]}]},"validationActions":["Deny"],"validations":[{"expression":"(\n  object.spec.containers.map(c, c.image)\n  +\n  object.spec.?initContainers.orValue([]).map(c, c.image)\n  +\n  object.spec.?ephemeralContainers.orValue([]).map(c, c.image)\n).all(ref,\n  ref == \"ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:8c29d96f146fe8715440090ef33f1cc6ed1ab4e70b2699b715040f9073f4fe8b\"\n)","message":"S4: Image is not the currently approved release digest"}]}}
+  creationTimestamp: "2026-12-04T13:13:11Z"
+  generation: 1
+  name: s4-approved-digest
+  namespace: signature-lab
+  resourceVersion: "99345"
+  uid: 0e9b1241-bd34-4746-84d1-02b2a31632ca
+spec:
+  evaluation:
+    background:
+      enabled: false
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+    - apiGroups:
+      - ""
+      apiVersions:
+      - v1
+      operations:
+      - CREATE
+      resources:
+      - pods
+  validationActions:
+  - Deny
+  validations:
+  - expression: |-
+      (
+        object.spec.containers.map(c, c.image)
+        +
+        object.spec.?initContainers.orValue([]).map(c, c.image)
+        +
+        object.spec.?ephemeralContainers.orValue([]).map(c, c.image)
+      ).all(ref,
+        ref == "ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:8c29d96f146fe8715440090ef33f1cc6ed1ab4e70b2699b715040f9073f4fe8b"
+      )
+    message: 'S4: Image is not the currently approved release digest'
+status:
+  autogen:
+    configs:
+      cronjobs:
+        spec:
+          evaluation:
+            background:
+              enabled: false
+          failurePolicy: Fail
+          matchConstraints:
+            resourceRules:
+            - apiGroups:
+              - batch
+              apiVersions:
+              - v1
+              operations:
+              - CREATE
+              resources:
+              - cronjobs
+          validationActions:
+          - Deny
+          validations:
+          - expression: |-
+              (
+                object.spec.jobTemplate.spec.template.spec.containers.map(c, c.image)
+                +
+                object.spec.jobTemplate.spec.template.spec.?initContainers.orValue([]).map(c, c.image)
+                +
+                object.spec.jobTemplate.spec.template.spec.?ephemeralContainers.orValue([]).map(c, c.image)
+              ).all(ref,
+                ref == "ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:8c29d96f146fe8715440090ef33f1cc6ed1ab4e70b2699b715040f9073f4fe8b"
+              )
+            message: 'S4: Image is not the currently approved release digest'
+        targets:
+        - group: batch
+          kind: CronJob
+          resource: cronjobs
+          version: v1
+      defaults:
+        spec:
+          evaluation:
+            background:
+              enabled: false
+          failurePolicy: Fail
+          matchConstraints:
+            resourceRules:
+            - apiGroups:
+              - apps
+              apiVersions:
+              - v1
+              operations:
+              - CREATE
+              resources:
+              - daemonsets
+              - deployments
+              - replicasets
+              - statefulsets
+            - apiGroups:
+              - batch
+              apiVersions:
+              - v1
+              operations:
+              - CREATE
+              resources:
+              - jobs
+          validationActions:
+          - Deny
+          validations:
+          - expression: |-
+              (
+                object.spec.template.spec.containers.map(c, c.image)
+                +
+                object.spec.template.spec.?initContainers.orValue([]).map(c, c.image)
+                +
+                object.spec.template.spec.?ephemeralContainers.orValue([]).map(c, c.image)
+              ).all(ref,
+                ref == "ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:8c29d96f146fe8715440090ef33f1cc6ed1ab4e70b2699b715040f9073f4fe8b"
+              )
+            message: 'S4: Image is not the currently approved release digest'
+        targets:
+        - group: apps
+          kind: DaemonSet
+          resource: daemonsets
+          version: v1
+        - group: apps
+          kind: Deployment
+          resource: deployments
+          version: v1
+        - group: apps
+          kind: ReplicaSet
+          resource: replicasets
+          version: v1
+        - group: apps
+          kind: StatefulSet
+          resource: statefulsets
+          version: v1
+        - group: batch
+          kind: Job
+          resource: jobs
+          version: v1
+  conditionStatus:
+    conditions:
+    - lastTransitionTime: "2026-12-04T13:13:11Z"
+      message: Background scanning disabled; reporting permissions not required.
+      reason: Succeeded
+      status: "True"
+      type: RBACPermissionsGranted
+    - lastTransitionTime: "2026-12-04T13:13:11Z"
+      message: Webhook configured.
+      reason: Succeeded
+      status: "True"
+      type: WebhookConfigured
+    message: ""
+    ready: true
+  generated: false
