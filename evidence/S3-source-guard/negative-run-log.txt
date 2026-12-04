@@ -1,0 +1,168 @@
+Build Sign and Attest	Set up job	﻿2026-12-04T11:23:37.7230741Z Current runner version: '2.338.2'
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7268264Z ##[group]Runner Image Provisioner
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7269517Z Hosted Compute Agent
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7270340Z Version: 20261111.635
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7271138Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7272429Z Build Date: 2026-11-11T01:49:01Z
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7273470Z Worker ID: {4ce4f0f5-d094-4c80-995f-9e2f40860513}
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7274452Z Region: eastus2
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7275226Z Cloud: Azure
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7275944Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7278544Z ##[group]Operating System
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7279433Z Ubuntu
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7280185Z 24.04.5
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7280916Z LTS
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7281603Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7282675Z ##[group]Runner Image
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7283627Z Image: ubuntu-24.04
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7284415Z Version: 20261129.29.1
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7285916Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7288436Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7289880Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7291735Z ##[group]GITHUB_TOKEN Permissions
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7295273Z Attestations: write
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7296186Z Contents: read
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7296987Z Metadata: read
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7297747Z Packages: write
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7298530Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7301510Z Secret source: Actions
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7303115Z Cache mode: write
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7304431Z Prepare workflow directory
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7853161Z Prepare all required actions
+Build Sign and Attest	Set up job	2026-12-04T11:23:37.7957262Z Getting action download info
+Build Sign and Attest	Set up job	2026-12-04T11:23:38.0648728Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Build Sign and Attest	Set up job	2026-12-04T11:23:38.1810286Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+Build Sign and Attest	Set up job	2026-12-04T11:23:38.5517664Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+Build Sign and Attest	Set up job	2026-12-04T11:23:38.8975482Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+Build Sign and Attest	Set up job	2026-12-04T11:23:39.2125295Z Download action repository 'sigstore/cosign-installer@v4.1.3' (SHA:756fe2d284c7292c4e9b62c8a28f1e5629c59532)
+Build Sign and Attest	Set up job	2026-12-04T11:23:39.3153664Z Download action repository 'actions/attest@v4' (SHA:1e69f48acb82d1966a394da916b4c1698aa569d6)
+Build Sign and Attest	Set up job	2026-12-04T11:23:39.6433982Z Complete job name: Build Sign and Attest
+Build Sign and Attest	Checkout source	﻿2026-12-04T11:23:39.7367586Z ##[group]Run actions/checkout@v4
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7368768Z with:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7369300Z   ref: s3-untrusted-source
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7370091Z   repository: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7375306Z   token: ***
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7375913Z   ssh-strict: true
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7376537Z   ssh-user: git
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7377055Z   persist-credentials: true
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7377677Z   clean: true
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7378213Z   sparse-checkout-cone-mode: true
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7378836Z   fetch-depth: 1
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7379335Z   fetch-tags: false
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7379792Z   show-progress: true
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7380217Z   lfs: false
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7380595Z   submodules: false
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7380959Z   set-safe-directory: true
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7381391Z   allow-unsafe-pr-checkout: false
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7382519Z env:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7382867Z   REGISTRY: ghcr.io
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7383393Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:23:39.7384010Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0178225Z Syncing repository: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0179896Z ##[group]Getting Git version info
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0180760Z Working directory is '/home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment'
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0182555Z [command]/usr/bin/git version
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0295801Z git version 2.56.1
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0320492Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0347369Z Temporarily overriding HOME='/home/runner/work/_temp/37212859-732d-40df-9cd5-2d7b9c560ea1' before making global git config changes
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0349325Z Adding repository directory to the temporary git global config as a safe directory
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0355641Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0422369Z Deleting the contents of '/home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment'
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0437032Z ##[group]Initializing the repository
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0441254Z [command]/usr/bin/git init /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0698304Z hint: Using 'master' as the name for the initial branch. This default branch name
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0700476Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0702694Z hint: to use in all of your new repositories, which will suppress this warning,
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0703740Z hint: call:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0704295Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0704990Z hint: 	git config --global init.defaultBranch <name>
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0705605Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0706304Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0707133Z hint: 'development'. The just-created branch can be renamed via this command:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0707737Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0708134Z hint: 	git branch -m <name>
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0708516Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0709244Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0711075Z Initialized empty Git repository in /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment/.git/
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0734023Z [command]/usr/bin/git remote add origin https://github.com/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0791848Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0793534Z ##[group]Disabling automatic garbage collection
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0810993Z [command]/usr/bin/git config --local gc.auto 0
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0847008Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0848090Z ##[group]Setting up auth
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0854439Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.0910754Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1277635Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1318353Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1517854Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1555368Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1753886Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1799306Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1800512Z ##[group]Fetching the repository
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.1814541Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/heads/s3-untrusted-source*:refs/remotes/origin/s3-untrusted-source* +refs/tags/s3-untrusted-source*:refs/tags/s3-untrusted-source*
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4561081Z From https://github.com/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4563533Z  * [new branch]      s3-untrusted-source -> origin/s3-untrusted-source
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4567074Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4568438Z ##[group]Determining the checkout info
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4574690Z [command]/usr/bin/git branch --list --remote origin/s3-untrusted-source
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4617106Z   origin/s3-untrusted-source
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4626106Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4627343Z [command]/usr/bin/git sparse-checkout disable
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4685656Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4719671Z ##[group]Checking out the ref
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4722590Z [command]/usr/bin/git checkout --progress --force -B s3-untrusted-source refs/remotes/origin/s3-untrusted-source
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4814085Z Switched to a new branch 's3-untrusted-source'
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4818635Z branch 's3-untrusted-source' set up to track 'origin/s3-untrusted-source'.
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4824384Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4864441Z [command]/usr/bin/git log -1 --format=%H
+Build Sign and Attest	Checkout source	2026-12-04T11:23:40.4888795Z cc23c504c8820d0410f18dc4c64b986672afeece
+Build Sign and Attest	Record checked-out source commit	﻿2026-12-04T11:23:40.5124015Z ##[group]Run echo "Selected source ref: s3-untrusted-source"
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5124755Z ^[[36;1mecho "Selected source ref: s3-untrusted-source"^[[0m
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5125381Z ^[[36;1mecho "Checked-out commit: $(git rev-parse HEAD)"^[[0m
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5157940Z shell: /usr/bin/bash -e {0}
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5158446Z env:
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5158778Z   REGISTRY: ghcr.io
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5159299Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5159799Z ##[endgroup]
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5235444Z Selected source ref: s3-untrusted-source
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:23:40.5252279Z Checked-out commit: cc23c504c8820d0410f18dc4c64b986672afeece
+Build Sign and Attest	Verify source commit integrity	﻿2026-12-04T11:23:40.5296035Z ##[group]Run EXPECTED_COMMIT="${GITHUB_SHA}"
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5296576Z ^[[36;1mEXPECTED_COMMIT="${GITHUB_SHA}"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5297031Z ^[[36;1mACTUAL_COMMIT="$(git rev-parse HEAD)"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5297531Z ^[[36;1m^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5297910Z ^[[36;1mecho "Expected commit: ${EXPECTED_COMMIT}"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5298452Z ^[[36;1mecho "Actual checkout commit: ${ACTUAL_COMMIT}"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5298886Z ^[[36;1m^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5299261Z ^[[36;1mif [ "${EXPECTED_COMMIT}" != "${ACTUAL_COMMIT}" ]; then^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5300185Z ^[[36;1m  echo "::error::Source integrity verification failed"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5300776Z ^[[36;1m  echo "::error::Checked-out source does not match the workflow commit"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5301313Z ^[[36;1m  exit 1^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5301671Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5302170Z ^[[36;1m^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5302727Z ^[[36;1mecho "Source integrity verification passed"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5332782Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5333476Z env:
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5333835Z   REGISTRY: ghcr.io
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5334333Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5334857Z ##[endgroup]
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5400728Z Expected commit: d4ed9617eb86af2a588590ce3204646065b7cebd
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5402147Z Actual checkout commit: cc23c504c8820d0410f18dc4c64b986672afeece
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5424198Z ##[error]Source integrity verification failed
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5431668Z ##[error]Checked-out source does not match the workflow commit
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:23:40.5434979Z ##[error]Process completed with exit code 1.
+Build Sign and Attest	Post Checkout source	﻿2026-12-04T11:23:40.5637535Z Post job cleanup.
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6476685Z [command]/usr/bin/git version
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6519691Z git version 2.56.1
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6555837Z Temporarily overriding HOME='/home/runner/work/_temp/61d6ded0-a639-460b-9e97-752b94e6311c' before making global git config changes
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6557801Z Adding repository directory to the temporary git global config as a safe directory
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6561275Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6603811Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6638791Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6883958Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6908811Z http.https://github.com/.extraheader
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6945982Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.6976550Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.7277628Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build Sign and Attest	Post Checkout source	2026-12-04T11:23:40.7323982Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build Sign and Attest	Complete job	﻿2026-12-04T11:23:40.7841465Z Cleaning up orphan processes
+Build Sign and Attest	Complete job	2026-12-04T11:23:40.8240907Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

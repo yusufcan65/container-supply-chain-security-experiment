@@ -1,0 +1,1363 @@
+Build Sign and Attest	Set up job	﻿2026-12-04T11:21:23.0868896Z Current runner version: '2.338.2'
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0905417Z ##[group]Runner Image Provisioner
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0906714Z Hosted Compute Agent
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0907853Z Version: 20261111.635
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0908898Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0910787Z Build Date: 2026-11-11T01:49:01Z
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0912345Z Worker ID: {fee422a6-6c60-4da3-ba57-abb8716d8ca1}
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0913764Z Region: eastus
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0914809Z Cloud: Azure
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0915676Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0918124Z ##[group]Operating System
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0919225Z Ubuntu
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0920083Z 24.04.5
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0921121Z LTS
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0922205Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0923250Z ##[group]Runner Image
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0924351Z Image: ubuntu-24.04
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0925281Z Version: 20261129.29.1
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0927255Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0930341Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0932309Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0934624Z ##[group]GITHUB_TOKEN Permissions
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0937627Z Attestations: write
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0938717Z Contents: read
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0939676Z Metadata: read
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0940615Z Packages: write
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0941935Z ##[endgroup]
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0944973Z Secret source: Actions
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0946597Z Cache mode: write
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.0948109Z Prepare workflow directory
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.1516448Z Prepare all required actions
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.1621263Z Getting action download info
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.4560606Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.6363112Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+Build Sign and Attest	Set up job	2026-12-04T11:21:23.8302517Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+Build Sign and Attest	Set up job	2026-12-04T11:21:24.0364219Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+Build Sign and Attest	Set up job	2026-12-04T11:21:24.2337172Z Download action repository 'sigstore/cosign-installer@v4.1.3' (SHA:756fe2d284c7292c4e9b62c8a28f1e5629c59532)
+Build Sign and Attest	Set up job	2026-12-04T11:21:24.3051942Z Download action repository 'actions/attest@v4' (SHA:1e69f48acb82d1966a394da916b4c1698aa569d6)
+Build Sign and Attest	Set up job	2026-12-04T11:21:24.6349935Z Complete job name: Build Sign and Attest
+Build Sign and Attest	Checkout source	﻿2026-12-04T11:21:24.7425081Z ##[group]Run actions/checkout@v4
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7426058Z with:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7426503Z   ref: main
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7427137Z   repository: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7431840Z   token: ***
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7432344Z   ssh-strict: true
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7432807Z   ssh-user: git
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7433283Z   persist-credentials: true
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7433829Z   clean: true
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7434305Z   sparse-checkout-cone-mode: true
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7434854Z   fetch-depth: 1
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7435307Z   fetch-tags: false
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7435789Z   show-progress: true
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7436265Z   lfs: false
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7436701Z   submodules: false
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7437176Z   set-safe-directory: true
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7437720Z   allow-unsafe-pr-checkout: false
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7438564Z env:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7439001Z   REGISTRY: ghcr.io
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7439641Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:21:24.7440425Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0762250Z Syncing repository: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0766639Z ##[group]Getting Git version info
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0770141Z Working directory is '/home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment'
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0774522Z [command]/usr/bin/git version
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0913129Z git version 2.56.1
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0928401Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0947547Z Temporarily overriding HOME='/home/runner/work/_temp/d30c9d37-ac75-42fe-926a-f4ceca2fea6a' before making global git config changes
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0953160Z Adding repository directory to the temporary git global config as a safe directory
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.0962237Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1028927Z Deleting the contents of '/home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment'
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1036197Z ##[group]Initializing the repository
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1040667Z [command]/usr/bin/git init /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1195881Z hint: Using 'master' as the name for the initial branch. This default branch name
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1201249Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1205134Z hint: to use in all of your new repositories, which will suppress this warning,
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1207956Z hint: call:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1209424Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1211209Z hint: 	git config --global init.defaultBranch <name>
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1227248Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1229018Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1231275Z hint: 'development'. The just-created branch can be renamed via this command:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1233722Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1234705Z hint: 	git branch -m <name>
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1235796Z hint:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1237238Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1240969Z Initialized empty Git repository in /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment/.git/
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1250463Z [command]/usr/bin/git remote add origin https://github.com/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1313649Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1317339Z ##[group]Disabling automatic garbage collection
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1319700Z [command]/usr/bin/git config --local gc.auto 0
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1384491Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1387238Z ##[group]Setting up auth
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1390040Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.1435665Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2008853Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2061452Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2328378Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2378773Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2635014Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2687808Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2689786Z ##[group]Fetching the repository
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.2705886Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/heads/main*:refs/remotes/origin/main* +refs/tags/main*:refs/tags/main*
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5878485Z From https://github.com/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5881011Z  * [new branch]      main       -> origin/main
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5885663Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5887537Z ##[group]Determining the checkout info
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5892264Z [command]/usr/bin/git branch --list --remote origin/main
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5944443Z   origin/main
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5950230Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.5954490Z [command]/usr/bin/git sparse-checkout disable
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6020120Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6060054Z ##[group]Checking out the ref
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6065268Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6194758Z Switched to a new branch 'main'
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6202006Z branch 'main' set up to track 'origin/main'.
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6209479Z ##[endgroup]
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6259270Z [command]/usr/bin/git log -1 --format=%H
+Build Sign and Attest	Checkout source	2026-12-04T11:21:25.6292997Z d4ed9617eb86af2a588590ce3204646065b7cebd
+Build Sign and Attest	Record checked-out source commit	﻿2026-12-04T11:21:25.6578812Z ##[group]Run echo "Selected source ref: main"
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6580282Z ^[[36;1mecho "Selected source ref: main"^[[0m
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6582020Z ^[[36;1mecho "Checked-out commit: $(git rev-parse HEAD)"^[[0m
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6629135Z shell: /usr/bin/bash -e {0}
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6630172Z env:
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6630956Z   REGISTRY: ghcr.io
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6632433Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6633989Z ##[endgroup]
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6726765Z Selected source ref: main
+Build Sign and Attest	Record checked-out source commit	2026-12-04T11:21:25.6745403Z Checked-out commit: d4ed9617eb86af2a588590ce3204646065b7cebd
+Build Sign and Attest	Verify source commit integrity	﻿2026-12-04T11:21:25.6820727Z ##[group]Run EXPECTED_COMMIT="${GITHUB_SHA}"
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6822206Z ^[[36;1mEXPECTED_COMMIT="${GITHUB_SHA}"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6823471Z ^[[36;1mACTUAL_COMMIT="$(git rev-parse HEAD)"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6824697Z ^[[36;1m^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6825651Z ^[[36;1mecho "Expected commit: ${EXPECTED_COMMIT}"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6827119Z ^[[36;1mecho "Actual checkout commit: ${ACTUAL_COMMIT}"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6828409Z ^[[36;1m^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6829449Z ^[[36;1mif [ "${EXPECTED_COMMIT}" != "${ACTUAL_COMMIT}" ]; then^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6831056Z ^[[36;1m  echo "::error::Source integrity verification failed"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6833019Z ^[[36;1m  echo "::error::Checked-out source does not match the workflow commit"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6834600Z ^[[36;1m  exit 1^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6835439Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6836229Z ^[[36;1m^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6837201Z ^[[36;1mecho "Source integrity verification passed"^[[0m
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6881291Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6882950Z env:
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6883749Z   REGISTRY: ghcr.io
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6885017Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6886514Z ##[endgroup]
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6976290Z Expected commit: d4ed9617eb86af2a588590ce3204646065b7cebd
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6979341Z Actual checkout commit: d4ed9617eb86af2a588590ce3204646065b7cebd
+Build Sign and Attest	Verify source commit integrity	2026-12-04T11:21:25.6981917Z Source integrity verification passed
+Build Sign and Attest	Set up Docker Buildx	﻿2026-12-04T11:21:25.7164432Z ##[group]Run docker/setup-buildx-action@v3
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7165597Z with:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7166407Z   driver: docker-container
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7167346Z   use: true
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7168141Z   keep-state: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7169008Z   cache-binary: true
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7169874Z   cleanup: true
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7170696Z   install: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7171734Z env:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7172519Z   REGISTRY: ghcr.io
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7173747Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.7175200Z ##[endgroup]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.9819860Z (node:2289) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.9823142Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:25.9964652Z ##[group]Docker info
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.0012841Z [command]/usr/bin/docker version
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1465273Z Client: Docker Engine - Community
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1468855Z  Version:           28.0.4
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1471289Z  API version:       1.48
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1473379Z  Go version:        go1.23.7
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1475190Z  Git commit:        b8034c0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1476999Z  Built:             Tue Mar 25 15:07:16 2025
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1479054Z  OS/Arch:           linux/amd64
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1481083Z  Context:           default
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1482692Z 
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1483724Z Server: Docker Engine - Community
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1485511Z  Engine:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1486818Z   Version:          28.0.4
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1488529Z   API version:      1.48 (minimum version 1.24)
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1490560Z   Go version:       go1.23.7
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1492643Z   Git commit:       6430e49
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1494382Z   Built:            Tue Mar 25 15:07:16 2025
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1496327Z   OS/Arch:          linux/amd64
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1498022Z   Experimental:     false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1499578Z  containerd:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1500956Z   Version:          v2.4.2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1503594Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1506326Z  runc:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1508039Z   Version:          1.5.3
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1510206Z   GitCommit:        v1.5.3-0-g46365c62
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1512486Z  docker-init:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1514066Z   Version:          0.19.0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1515794Z   GitCommit:        de40ad0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:26.1533611Z [command]/usr/bin/docker info
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0969800Z Client: Docker Engine - Community
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0970479Z  Version:    28.0.4
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0970918Z  Context:    default
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0971285Z  Debug Mode: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0971818Z  Plugins:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0972110Z   buildx: Docker Buildx (Docker Inc.)
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0972580Z     Version:  v0.39.1
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0973096Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0973786Z   compose: Docker Compose (Docker Inc.)
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0974110Z     Version:  v2.38.2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0974397Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0974650Z 
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0974728Z Server:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0974909Z  Containers: 0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0975098Z   Running: 0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0982542Z   Paused: 0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0982881Z   Stopped: 0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0983226Z  Images: 6
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0983561Z  Server Version: 28.0.4
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0983988Z  Storage Driver: overlay2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0984420Z   Backing Filesystem: extfs
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0984857Z   Supports d_type: true
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0985242Z   Using metacopy: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0985706Z   Native Overlay Diff: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0986121Z   userxattr: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0986495Z  Logging Driver: json-file
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0986924Z  Cgroup Driver: systemd
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0987472Z  Cgroup Version: 2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0987819Z  Plugins:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0988706Z   Volume: local
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0989158Z   Network: bridge host ipvlan macvlan null overlay
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0989930Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0990611Z  Swarm: inactive
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0990994Z  Runtimes: io.containerd.runc.v2 runc
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0991461Z  Default Runtime: runc
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0992110Z  Init Binary: docker-init
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0992649Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0993259Z  runc version: v1.5.3-0-g46365c62
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0993716Z  init version: de40ad0
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0994098Z  Security Options:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0994433Z   apparmor
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0994757Z   seccomp
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0995081Z    Profile: builtin
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0995441Z   cgroupns
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0996132Z  Kernel Version: 7.0.0-1020-azure
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0996622Z  Operating System: Ubuntu 24.04.5 LTS
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0997092Z  OSType: linux
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0997462Z  Architecture: x86_64
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0997827Z  CPUs: 4
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0998150Z  Total Memory: 15.61GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0998598Z  Name: runnervmdxvd2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0998995Z  ID: f5c8a4f0-e844-4a68-8e0e-aef6d6f4d520
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0999523Z  Docker Root Dir: /var/lib/docker
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.0999957Z  Debug Mode: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1000320Z  Username: githubactions
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1000714Z  Experimental: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1001107Z  Insecure Registries:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1007217Z   ::1/128
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1023399Z   127.0.0.0/8
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1023827Z  Live Restore Enabled: false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1024092Z 
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.1024743Z ##[endgroup]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.2502477Z ##[group]Buildx version
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.2530561Z [command]/usr/bin/docker buildx version
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3382496Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3429327Z ##[endgroup]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3616498Z ##[group]Inspecting default docker context
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3830948Z [
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3831279Z   {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3831466Z     "Name": "default",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3831896Z     "Metadata": {},
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3832112Z     "Endpoints": {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3832319Z       "docker": {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3832556Z         "Host": "unix:///var/run/docker.sock",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3832867Z         "SkipTLSVerify": false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3833123Z       }
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3833297Z     },
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3833515Z     "TLSMaterial": {},
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3833727Z     "Storage": {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3833951Z       "MetadataPath": "<IN MEMORY>",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3834211Z       "TLSPath": "<IN MEMORY>"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3834597Z     }
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3834805Z   }
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3834967Z ]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3835435Z ##[endgroup]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.3835858Z ##[group]Creating a new builder instance
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.5509009Z [command]/usr/bin/docker buildx create --name builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2 --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.6538656Z builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.6586043Z ##[endgroup]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.6586843Z ##[group]Booting builder
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.6632448Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.7311819Z #1 [internal] booting buildkit
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:28.8819290Z #1 pulling image moby/buildkit:buildx-stable-1
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:30.9494045Z #1 pulling image moby/buildkit:buildx-stable-1 2.2s done
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.1009391Z #1 creating container buildx_buildkit_builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.2541114Z #1 creating container buildx_buildkit_builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20 0.3s done
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3000639Z #1 DONE 2.5s
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3365678Z Name:          builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3366585Z Driver:        docker-container
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3367518Z Last Activity: 2026-12-04 11:21:28 +0000 UTC
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3368541Z 
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3368976Z Nodes:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3369670Z Name:                  builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3370611Z Endpoint:              unix:///var/run/docker.sock
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3371414Z Status:                running
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3372383Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3373102Z BuildKit version:      v0.35.1
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3373584Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/386
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3374077Z Labels:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3374796Z  org.mobyproject.buildkit.worker.executor:         oci
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3375381Z  org.mobyproject.buildkit.worker.hostname:         6d85e7dbf106
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3375950Z  org.mobyproject.buildkit.worker.network:          host
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3376495Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3377066Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3377619Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3378093Z GC Policy rule#0:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3378427Z  All:            false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3378913Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3379450Z  Keep Duration:  48h0m0s
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3379819Z  Max Used Space: 488.3MiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3380180Z GC Policy rule#1:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3380514Z  All:            false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3380856Z  Keep Duration:  1440h0m0s
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3381216Z  Reserved Space: 9.313GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3381841Z  Max Used Space: 93.13GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3382222Z  Min Free Space: 27.01GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3382590Z GC Policy rule#2:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3382964Z  All:            false
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3383310Z  Reserved Space: 9.313GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3383660Z  Max Used Space: 93.13GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3384012Z  Min Free Space: 27.01GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3384355Z GC Policy rule#3:
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3384682Z  All:            true
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3385029Z  Reserved Space: 9.313GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3385377Z  Max Used Space: 93.13GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3385759Z  Min Free Space: 27.01GiB
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.3434156Z ##[endgroup]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4749190Z ##[group]Inspect builder
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4814694Z {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4815082Z   "nodes": [
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4815421Z     {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4815887Z       "name": "builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4816541Z       "endpoint": "unix:///var/run/docker.sock",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4817105Z       "status": "running",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4818029Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4819098Z       "buildkit": "v0.35.1",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4819695Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4820404Z       "features": {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4820981Z         "Automatically load images to the Docker Engine image store": true,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4821973Z         "Cache export": true,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4822422Z         "Direct push": true,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4822853Z         "Docker exporter": true,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4823292Z         "Multi-platform build": true,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4823712Z         "OCI exporter": true
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4824048Z       },
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4824326Z       "labels": {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4824733Z         "org.mobyproject.buildkit.worker.executor": "oci",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4825397Z         "org.mobyproject.buildkit.worker.hostname": "6d85e7dbf106",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4826106Z         "org.mobyproject.buildkit.worker.network": "host",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4827219Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4828017Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4828696Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4829223Z       },
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4829729Z       "gcPolicy": [
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4830113Z         {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4830436Z           "all": false,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4830758Z           "filter": [
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4831254Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4832037Z           ],
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4832339Z           "keepDuration": "48h0m0s",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4832795Z           "maxUsedSpace": "488.3MiB"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4833211Z         },
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4833770Z         {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4834092Z           "all": false,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4834468Z           "keepDuration": "1440h0m0s",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4834938Z           "reservedSpace": "9.313GiB",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4835396Z           "maxUsedSpace": "93.13GiB",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4835837Z           "minFreeSpace": "27.01GiB"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4836286Z         },
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4836551Z         {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4836855Z           "all": false,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4837233Z           "reservedSpace": "9.313GiB",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4837689Z           "maxUsedSpace": "93.13GiB",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4838144Z           "minFreeSpace": "27.01GiB"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4838597Z         },
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4838910Z         {
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4839229Z           "all": true,
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4839587Z           "reservedSpace": "9.313GiB",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4840060Z           "maxUsedSpace": "93.13GiB",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4840508Z           "minFreeSpace": "27.01GiB"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4840880Z         }
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4841137Z       ]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4841391Z     }
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4841902Z   ],
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4842295Z   "name": "builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4842835Z   "driver": "docker-container",
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4843270Z   "lastActivity": "2026-12-04T11:21:28.000Z"
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4843755Z }
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4844483Z ##[endgroup]
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4845045Z ##[group]BuildKit version
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4845508Z builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20: v0.35.1
+Build Sign and Attest	Set up Docker Buildx	2026-12-04T11:21:31.4846246Z ##[endgroup]
+Build Sign and Attest	Log in to GHCR	﻿2026-12-04T11:21:31.5003983Z ##[group]Run docker/login-action@v3
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5004292Z with:
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5004482Z   registry: ghcr.io
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5004695Z   username: yusufcan65
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5007437Z   password: ***
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5007655Z   logout: true
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5007846Z env:
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5008020Z   REGISTRY: ghcr.io
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5008337Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.5008719Z ##[endgroup]
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.8191101Z Logging into ghcr.io...
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.8215841Z (node:2772) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:31.8217483Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Build Sign and Attest	Log in to GHCR	2026-12-04T11:21:32.1457377Z Login Succeeded!
+Build Sign and Attest	Build and push image	﻿2026-12-04T11:21:32.1666104Z ##[group]Run docker/build-push-action@v6
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1666421Z with:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1666611Z   context: .
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1666799Z   push: true
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1666991Z   platforms: linux/amd64
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1667212Z   provenance: true
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1667407Z   sbom: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1667607Z   build-args: APP_VERSION=1.0.0
+Build Sign and Attest	Build and push image	
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1668052Z   tags: ghcr.io/yusufcan65/container-supply-chain-security-experiment:release-47324456994-1
+Build Sign and Attest	Build and push image	
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1668512Z   load: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1668722Z   no-cache: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1668921Z   pull: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1671437Z   github-token: ***
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1671790Z env:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1671969Z   REGISTRY: ghcr.io
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1672282Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.1672642Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4155640Z (node:2792) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4157028Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4178499Z ##[group]GitHub Actions runtime token ACs
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4188954Z refs/heads/main: read/write
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4190086Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4190710Z ##[group]Docker info
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4244548Z [command]/usr/bin/docker version
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4612987Z Client: Docker Engine - Community
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4632166Z  Version:           28.0.4
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4642133Z  API version:       1.48
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4662455Z  Go version:        go1.23.7
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4692308Z  Git commit:        b8034c0
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4692912Z  Built:             Tue Mar 25 15:07:16 2025
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4693401Z  OS/Arch:           linux/amd64
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4693798Z  Context:           default
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4694044Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4694215Z Server: Docker Engine - Community
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4694617Z  Engine:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4694936Z   Version:          28.0.4
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4695356Z   API version:      1.48 (minimum version 1.24)
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4695842Z   Go version:       go1.23.7
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4696221Z   Git commit:       6430e49
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4696610Z   Built:            Tue Mar 25 15:07:16 2025
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4697052Z   OS/Arch:          linux/amd64
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4697298Z   Experimental:     false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4697529Z  containerd:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4697717Z   Version:          v2.4.2
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4698018Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4698370Z  runc:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4698707Z   Version:          1.5.3
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4699255Z   GitCommit:        v1.5.3-0-g46365c62
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4699797Z  docker-init:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4700119Z   Version:          0.19.0
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4700492Z   GitCommit:        de40ad0
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.4701215Z [command]/usr/bin/docker info
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5605781Z Client: Docker Engine - Community
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5622233Z  Version:    28.0.4
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5622882Z  Context:    default
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5623619Z  Debug Mode: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5624148Z  Plugins:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5624742Z   buildx: Docker Buildx (Docker Inc.)
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5625619Z     Version:  v0.39.1
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5626339Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5627183Z   compose: Docker Compose (Docker Inc.)
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5627620Z     Version:  v2.38.2
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5628096Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5628500Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5628615Z Server:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5628930Z  Containers: 1
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5629233Z   Running: 1
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5629555Z   Paused: 0
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5629842Z   Stopped: 0
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5630124Z  Images: 7
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5630422Z  Server Version: 28.0.4
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5630794Z  Storage Driver: overlay2
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5631853Z   Backing Filesystem: extfs
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5632264Z   Supports d_type: true
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5632643Z   Using metacopy: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5633029Z   Native Overlay Diff: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5633426Z   userxattr: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5633775Z  Logging Driver: json-file
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5634171Z  Cgroup Driver: systemd
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5634538Z  Cgroup Version: 2
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5634877Z  Plugins:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5635179Z   Volume: local
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5635558Z   Network: bridge host ipvlan macvlan null overlay
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5636237Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5636844Z  Swarm: inactive
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5637187Z  Runtimes: io.containerd.runc.v2 runc
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5637735Z  Default Runtime: runc
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5638080Z  Init Binary: docker-init
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5638606Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5639216Z  runc version: v1.5.3-0-g46365c62
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5639651Z  init version: de40ad0
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5640002Z  Security Options:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5640323Z   apparmor
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5640599Z   seccomp
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5640880Z    Profile: builtin
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5641190Z   cgroupns
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5641481Z  Kernel Version: 7.0.0-1020-azure
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5642081Z  Operating System: Ubuntu 24.04.5 LTS
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5642500Z  OSType: linux
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5642817Z  Architecture: x86_64
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5643680Z  CPUs: 4
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5643992Z  Total Memory: 15.61GiB
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5644355Z  Name: runnervmdxvd2
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5644732Z  ID: f5c8a4f0-e844-4a68-8e0e-aef6d6f4d520
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5645183Z  Docker Root Dir: /var/lib/docker
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5645568Z  Debug Mode: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5645887Z  Username: githubactions
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5646240Z  Experimental: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5646569Z  Insecure Registries:
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5646962Z   ::1/128
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5647229Z   127.0.0.0/8
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5647540Z  Live Restore Enabled: false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5647802Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5648317Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5648901Z ##[group]Proxy configuration
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5649309Z No proxy configuration found
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.5649909Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.6327399Z ##[group]Buildx version
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.6354139Z [command]/usr/bin/docker buildx version
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.6955678Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.6998404Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.6999007Z ##[group]Builder info
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8095819Z {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8096650Z   "nodes": [
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8097316Z     {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8098103Z       "name": "builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8099102Z       "endpoint": "unix:///var/run/docker.sock",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8099954Z       "status": "running",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8101345Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8103478Z       "buildkit": "v0.35.1",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8104482Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8105584Z       "features": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8106476Z         "Automatically load images to the Docker Engine image store": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8107453Z         "Cache export": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8108166Z         "Direct push": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8108887Z         "Docker exporter": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8109423Z         "Multi-platform build": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8110129Z         "OCI exporter": true
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8110758Z       },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8111370Z       "labels": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8112222Z         "org.mobyproject.buildkit.worker.executor": "oci",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8112976Z         "org.mobyproject.buildkit.worker.hostname": "6d85e7dbf106",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8114144Z         "org.mobyproject.buildkit.worker.network": "host",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8114948Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8115816Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8116668Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8117337Z       },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8117653Z       "gcPolicy": [
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8117994Z         {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8118350Z           "all": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8118732Z           "filter": [
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8119330Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8120006Z           ],
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8120362Z           "keepDuration": "48h0m0s",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8120859Z           "maxUsedSpace": "488.3MiB"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8121320Z         },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8122030Z         {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8122324Z           "all": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8122730Z           "keepDuration": "1440h0m0s",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8123201Z           "reservedSpace": "9.313GiB",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8123657Z           "maxUsedSpace": "93.13GiB",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8124054Z           "minFreeSpace": "27.01GiB"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8124542Z         },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8125252Z         {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8139988Z           "all": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8140447Z           "reservedSpace": "9.313GiB",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8141032Z           "maxUsedSpace": "93.13GiB",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8142480Z           "minFreeSpace": "27.01GiB"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8142964Z         },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8143275Z         {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8143595Z           "all": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8143998Z           "reservedSpace": "9.313GiB",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8144474Z           "maxUsedSpace": "93.13GiB",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8144950Z           "minFreeSpace": "27.01GiB"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8145346Z         }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8145618Z       ]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8145959Z     }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8146258Z   ],
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8146660Z   "name": "builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8147225Z   "driver": "docker-container",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8147745Z   "lastActivity": "2026-12-04T11:21:28.000Z"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8148240Z }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8148911Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:32.8967801Z [command]/usr/bin/docker buildx build --build-arg APP_VERSION=1.0.0 --iidfile /home/runner/work/_temp/docker-actions-toolkit-L9NqBa/build-iidfile-4522673369.txt --platform linux/amd64 --attest type=provenance,builder-id=https://github.com/yusufcan65/container-supply-chain-security-experiment/actions/runs/47324456994/attempts/1 --attest type=sbom,disabled=true --tag ghcr.io/yusufcan65/container-supply-chain-security-experiment:release-47324456994-1 --metadata-file /home/runner/work/_temp/docker-actions-toolkit-L9NqBa/build-metadata-fabfef5495.json --push .
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2517366Z #0 building with "builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2" instance using docker-container driver
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2518407Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2518686Z #1 [internal] load build definition from Dockerfile
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2519360Z #1 transferring dockerfile: 238B 0.0s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2519916Z #1 DONE 0.0s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2520138Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2520467Z #2 [auth] library/python:pull token for registry-1.docker.io
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2521143Z #2 DONE 0.0s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2521365Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.2521987Z #3 [internal] load metadata for docker.io/library/python:3.12-alpine
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.3980117Z #3 DONE 0.3s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5044540Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5046042Z #4 [internal] load .dockerignore
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5047015Z #4 transferring context: 2B done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5047642Z #4 DONE 0.0s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5047836Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5047996Z #5 [internal] load build context
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5048588Z #5 transferring context: 1.15kB done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5049003Z #5 DONE 0.0s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5049675Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5050615Z #6 [1/3] FROM docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5052706Z #6 resolve docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89 done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5053850Z #6 sha256:cc36311dc778ba4d60f5286dc5de96f657c8f9ac4a0bd62ce0f9606aae0d4418 248B / 248B 0.0s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.5055039Z #6 sha256:113b91713f05dfc8999a7dd895088c7afb068e656eb1c802fab15c92d3e5c4e1 13.78MB / 13.78MB 0.1s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.7020499Z #6 sha256:aa121b1b1cdb977b7ae6ba67331cfbf474c3d8060e5d90c833a9abdf86370a60 411.99kB / 411.99kB 0.1s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.7023375Z #6 sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 3.85MB / 3.85MB 0.1s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.7024110Z #6 extracting sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 0.1s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.7024759Z #6 extracting sha256:aa121b1b1cdb977b7ae6ba67331cfbf474c3d8060e5d90c833a9abdf86370a60 0.1s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.7025252Z #6 DONE 0.3s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.8527722Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.8528962Z #6 [1/3] FROM docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+Build Sign and Attest	Build and push image	2026-12-04T11:21:33.8530233Z #6 extracting sha256:113b91713f05dfc8999a7dd895088c7afb068e656eb1c802fab15c92d3e5c4e1
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.0656273Z #6 extracting sha256:113b91713f05dfc8999a7dd895088c7afb068e656eb1c802fab15c92d3e5c4e1 0.4s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.0657618Z #6 DONE 0.7s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1684719Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1685958Z #6 [1/3] FROM docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1687397Z #6 extracting sha256:cc36311dc778ba4d60f5286dc5de96f657c8f9ac4a0bd62ce0f9606aae0d4418 done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1687953Z #6 DONE 0.7s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1688078Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1688160Z #7 [2/3] WORKDIR /app
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1688630Z #7 DONE 0.1s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1688782Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1688896Z #8 [3/3] COPY app/server.py /app/server.py
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1689183Z #8 DONE 0.0s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1689291Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1689380Z #9 exporting to image
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1689601Z #9 exporting layers 0.0s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1690040Z #9 exporting manifest sha256:1904bbb701d79337139e129d0b9a22296c22a9622ad7da7524ceeec68850f0d3 done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1690873Z #9 exporting config sha256:2154bcfd590f3a6440375bd637c53907d5afa82fcf695450cb5670dae13d9d23 done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.1692073Z #9 exporting attestation manifest sha256:dc95cb96fe113673dc6b7fc9d9090908c6ed3dc33b3e2b972508bacede20744a
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3813653Z #9 ...
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3813992Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3814659Z #10 [auth] yusufcan65/container-supply-chain-security-experiment:pull,push token for ghcr.io
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3815270Z #10 DONE 0.0s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3815423Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3815528Z #9 exporting to image
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3816119Z #9 exporting attestation manifest sha256:dc95cb96fe113673dc6b7fc9d9090908c6ed3dc33b3e2b972508bacede20744a done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3817148Z #9 exporting manifest list sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861 done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:34.3817723Z #9 pushing layers
+Build Sign and Attest	Build and push image	2026-12-04T11:21:36.4044004Z #9 pushing layers 2.2s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:36.4046009Z #9 pushing manifest for ghcr.io/yusufcan65/container-supply-chain-security-experiment:release-47324456994-1@sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Build and push image	2026-12-04T11:21:37.9777197Z #9 pushing manifest for ghcr.io/yusufcan65/container-supply-chain-security-experiment:release-47324456994-1@sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861 1.6s done
+Build Sign and Attest	Build and push image	2026-12-04T11:21:37.9778540Z #9 DONE 3.8s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0025842Z 
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0026338Z #11 resolving provenance for metadata file
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0026883Z #11 DONE 0.0s
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0159174Z ##[group]ImageID
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0161062Z sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0162197Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0162735Z ##[group]Digest
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0163387Z sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0173100Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0173711Z ##[group]Metadata
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0174080Z {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0174399Z   "buildx.build.provenance": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0174810Z     "builder": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0175700Z       "id": "https://github.com/yusufcan65/container-supply-chain-security-experiment/actions/runs/47324456994/attempts/1"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0176667Z     },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0177079Z     "buildType": "https://mobyproject.org/buildkit@v1",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0177598Z     "materials": [
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0177918Z       {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0178350Z         "uri": "pkg:docker/python@3.12-alpine?platform=linux%2Famd64",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0178972Z         "digest": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0179551Z           "sha256": "c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0180251Z         }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0180534Z       }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0180822Z     ],
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0181018Z     "invocation": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0181234Z       "configSource": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0181887Z         "entryPoint": "Dockerfile"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0182157Z       },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0182348Z       "parameters": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0182569Z         "frontend": "dockerfile.v0",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0183370Z         "args": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0183770Z           "build-arg:APP_VERSION": "1.0.0"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0184235Z         },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0184557Z         "locals": [
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0184870Z           {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0185178Z             "name": "context"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0185544Z           },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0185861Z           {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0186177Z             "name": "dockerfile"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0186611Z           }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0186931Z         ],
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0187243Z         "root": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0187544Z           "configSource": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0187799Z             "path": "Dockerfile"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0188041Z           },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0188238Z           "request": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0188453Z             "args": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0188673Z               "build-arg:APP_VERSION": "1.0.0",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0188979Z               "vcs:localdir:context": ".",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0189284Z               "vcs:localdir:dockerfile": ".",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0189650Z               "vcs:revision": "d4ed9617eb86af2a588590ce3204646065b7cebd",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0190225Z               "vcs:source": "https://github.com/yusufcan65/container-supply-chain-security-experiment"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0190706Z             }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0190883Z           }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0191049Z         },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0191261Z         "compatibilityVersion": 30
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0191769Z       },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0191973Z       "environment": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0192190Z         "dockerfileVersion": "1.29.0",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0192449Z         "github_actor": "yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0192697Z         "github_actor_id": "100339851",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0192970Z         "github_event_name": "workflow_dispatch",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0193256Z         "github_event_payload": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0193486Z           "inputs": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0193726Z             "omit_provenance": "false",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0193979Z             "source_ref": "main"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0194195Z           },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0194386Z           "ref": "refs/heads/main",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0194626Z           "repository": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0194843Z             "allow_forking": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0195406Z             "archive_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/{archive_format}{/ref}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0196008Z             "archived": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0196950Z             "assignees_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/assignees{/user}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0197955Z             "blobs_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/git/blobs{/sha}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0198862Z             "branches_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/branches{/branch}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0199691Z             "clone_url": "https://github.com/yusufcan65/container-supply-chain-security-experiment.git",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0200611Z             "collaborators_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/collaborators{/collaborator}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0201813Z             "comments_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/comments{/number}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0202783Z             "commits_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/commits{/sha}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0203757Z             "compare_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/compare/{base}...{head}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0204704Z             "contents_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/contents/{+path}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0205639Z             "contributors_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/contributors",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0206449Z             "created_at": "2026-12-03T16:23:01Z",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0206750Z             "default_branch": "main",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0207333Z             "deployments_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/deployments",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0207950Z             "description": null,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0208210Z             "disabled": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0208763Z             "downloads_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/downloads",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0209602Z             "events_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/events",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0210159Z             "fork": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0210393Z             "forks": 0,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0210621Z             "forks_count": 0,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0211144Z             "forks_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/forks",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0212061Z             "full_name": "yusufcan65/container-supply-chain-security-experiment",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0212830Z             "git_commits_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/git/commits{/sha}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0213760Z             "git_refs_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/git/refs{/sha}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0214641Z             "git_tags_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/git/tags{/sha}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0215434Z             "git_url": "git://github.com/yusufcan65/container-supply-chain-security-experiment.git",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0215951Z             "has_discussions": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0216247Z             "has_downloads": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0216515Z             "has_issues": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0216764Z             "has_pages": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0217024Z             "has_projects": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0217292Z             "has_pull_requests": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0217557Z             "has_wiki": true,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0217797Z             "homepage": null,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0218314Z             "hooks_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/hooks",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0219053Z             "html_url": "https://github.com/yusufcan65/container-supply-chain-security-experiment",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0219684Z             "id": 1482390723,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0219930Z             "is_template": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0220552Z             "issue_comment_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/issues/comments{/number}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0221758Z             "issue_events_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/issues/events{/number}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0222721Z             "issues_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/issues{/number}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0223622Z             "keys_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/keys{/key_id}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0224526Z             "labels_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/labels{/name}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0225062Z             "language": "Python",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0225595Z             "languages_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/languages",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0226148Z             "license": null,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0226622Z             "merges_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/merges",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0227577Z             "milestones_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/milestones{/number}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0229006Z             "mirror_url": null,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0229613Z             "name": "container-supply-chain-security-experiment",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0230292Z             "node_id": "R_kgDOWFt8ww",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0231401Z             "notifications_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/notifications{?since,all,participating}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0232689Z             "open_issues": 0,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0233077Z             "open_issues_count": 0,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0233458Z             "owner": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0233969Z               "avatar_url": "https://avatars.githubusercontent.com/u/100339851?v=4",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0234807Z               "events_url": "https://api.github.com/users/yusufcan65/events{/privacy}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0235602Z               "followers_url": "https://api.github.com/users/yusufcan65/followers",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0236448Z               "following_url": "https://api.github.com/users/yusufcan65/following{/other_user}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0237294Z               "gists_url": "https://api.github.com/users/yusufcan65/gists{/gist_id}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0237897Z               "gravatar_id": "",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0238333Z               "html_url": "https://github.com/yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0238801Z               "id": 100339851,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0239155Z               "login": "yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0239555Z               "node_id": "U_kgDOBfsQiw",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0240143Z               "organizations_url": "https://api.github.com/users/yusufcan65/orgs",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0240966Z               "received_events_url": "https://api.github.com/users/yusufcan65/received_events",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0242044Z               "repos_url": "https://api.github.com/users/yusufcan65/repos",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0242597Z               "site_admin": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0243219Z               "starred_url": "https://api.github.com/users/yusufcan65/starred{/owner}{/repo}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0244100Z               "subscriptions_url": "https://api.github.com/users/yusufcan65/subscriptions",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0244787Z               "type": "User",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0245210Z               "url": "https://api.github.com/users/yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0245698Z               "user_view_type": "public"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0246101Z             },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0246400Z             "private": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0247040Z             "pull_request_creation_policy": "all",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0247933Z             "pulls_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/pulls{/number}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0248813Z             "pushed_at": "2026-12-04T11:18:25Z",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0249801Z             "releases_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/releases{/id}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0250806Z             "size": 130,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0251214Z             "ssh_url": "git@github.com:yusufcan65/container-supply-chain-security-experiment.git",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0251956Z             "stargazers_count": 0,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0252508Z             "stargazers_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/stargazers",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0253346Z             "statuses_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/statuses/{sha}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0254180Z             "subscribers_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/subscribers",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0255032Z             "subscription_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/subscription",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0255777Z             "svn_url": "https://github.com/yusufcan65/container-supply-chain-security-experiment",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0256449Z             "tags_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/tags",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0257393Z             "teams_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/teams",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0257899Z             "topics": [],
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0258398Z             "trees_url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment/git/trees{/sha}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0258954Z             "updated_at": "2026-12-03T17:37:26Z",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0259429Z             "url": "https://api.github.com/repos/yusufcan65/container-supply-chain-security-experiment",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0259894Z             "visibility": "public",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0260137Z             "watchers": 0,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0260354Z             "watchers_count": 0,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0260608Z             "web_commit_signoff_required": false
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0260870Z           },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0261046Z           "sender": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0261378Z             "avatar_url": "https://avatars.githubusercontent.com/u/100339851?v=4",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0262118Z             "events_url": "https://api.github.com/users/yusufcan65/events{/privacy}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0262602Z             "followers_url": "https://api.github.com/users/yusufcan65/followers",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0263111Z             "following_url": "https://api.github.com/users/yusufcan65/following{/other_user}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0263626Z             "gists_url": "https://api.github.com/users/yusufcan65/gists{/gist_id}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0263997Z             "gravatar_id": "",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0264263Z             "html_url": "https://github.com/yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0264547Z             "id": 100339851,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0264776Z             "login": "yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0265019Z             "node_id": "U_kgDOBfsQiw",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0265370Z             "organizations_url": "https://api.github.com/users/yusufcan65/orgs",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0265891Z             "received_events_url": "https://api.github.com/users/yusufcan65/received_events",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0266383Z             "repos_url": "https://api.github.com/users/yusufcan65/repos",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0266760Z             "site_admin": false,
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0267130Z             "starred_url": "https://api.github.com/users/yusufcan65/starred{/owner}{/repo}",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0267657Z             "subscriptions_url": "https://api.github.com/users/yusufcan65/subscriptions",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0268203Z             "type": "User",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0268476Z             "url": "https://api.github.com/users/yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0268786Z             "user_view_type": "public"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0269023Z           },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0269275Z           "workflow": ".github/workflows/release-source-guard.yml"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0269586Z         },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0269770Z         "github_job": "release",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0270014Z         "github_ref": "refs/heads/main",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0270268Z         "github_ref_name": "main",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0270514Z         "github_ref_protected": "false",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0270769Z         "github_ref_type": "branch",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0271159Z         "github_repository": "yusufcan65/container-supply-chain-security-experiment",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0271789Z         "github_repository_id": "1482390723",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0272090Z         "github_repository_owner": "yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0272386Z         "github_repository_owner_id": "100339851",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0272668Z         "github_run_attempt": "1",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0272909Z         "github_run_id": "47324456994",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0273157Z         "github_run_number": "1",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0273393Z         "github_runner_arch": "X64",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0273671Z         "github_runner_environment": "github-hosted",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0273970Z         "github_runner_image_os": "ubuntu24",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0274271Z         "github_runner_image_version": "20261129.29.1",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0274736Z         "github_runner_name": "GitHub Actions 1000000024",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0275029Z         "github_runner_os": "Linux",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0275390Z         "github_runner_tracking_id": "github_40b46af0-071c-4b2d-a6b2-48947cd874ab",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0275801Z         "github_server_url": "https://github.com",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0276101Z         "github_triggering_actor": "yusufcan65",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0276407Z         "github_workflow": "Source-Guarded Release",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0277115Z         "github_workflow_ref": "yusufcan65/container-supply-chain-security-experiment/.github/workflows/release-source-guard.yml@refs/heads/main",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0277832Z         "github_workflow_sha": "d4ed9617eb86af2a588590ce3204646065b7cebd",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0278185Z         "platform": "linux/amd64"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0278412Z       }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0278578Z     }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0278774Z   },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0279553Z   "buildx.build.ref": "builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2/builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20/08bvo72jkkrnt4oslb1tzb4gj",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0280217Z   "containerimage.descriptor": {
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0280553Z     "mediaType": "application/vnd.oci.image.index.v1+json",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0281021Z     "digest": "sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0281424Z     "size": 856
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0281860Z   },
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0282253Z   "containerimage.digest": "sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861",
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0283110Z   "image.name": "ghcr.io/yusufcan65/container-supply-chain-security-experiment:release-47324456994-1"
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0283586Z }
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0283932Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0284254Z ##[group]Reference
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0284741Z builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2/builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc20/08bvo72jkkrnt4oslb1tzb4gj
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0285407Z ##[endgroup]
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0285736Z ##[group]Check build summary support
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0286117Z Build summary supported!
+Build Sign and Attest	Build and push image	2026-12-04T11:21:38.0286461Z ##[endgroup]
+Build Sign and Attest	Install Cosign	﻿2026-12-04T11:21:38.0463852Z ##[group]Run sigstore/cosign-installer@v4.1.3
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0464177Z with:
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0464373Z   cosign-release: v3.1.4
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0464608Z   install-dir: $HOME/.cosign
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0464839Z   use-sudo: false
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0465032Z   curl-retries: 6
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0465210Z env:
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0465379Z   REGISTRY: ghcr.io
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0465710Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0466078Z ##[endgroup]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0525775Z ##[start-action display=Run #!/bin/bash;id=__sigstore_cosign-installer.__run]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0549515Z ##[group]Run #!/bin/bash
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0550195Z ^[[36;1m#!/bin/bash^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0550485Z ^[[36;1m# Substitute environment variables in install-dir input^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0550890Z ^[[36;1minstall_dir=$(envsubst <<<"${input_install_dir}")^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0551205Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0551412Z ^[[36;1m# cosign install script^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0551996Z ^[[36;1mshopt -s expand_aliases^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0552260Z ^[[36;1mif [ -z "$NO_COLOR" ]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0552573Z ^[[36;1m  alias log_info="echo -e \"\033[1;32mINFO\033[0m:\""^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0552936Z ^[[36;1m  alias log_error="echo -e \"\033[1;31mERROR\033[0m:\""^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0553239Z ^[[36;1melse^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0553451Z ^[[36;1m  alias log_info="echo \"INFO:\""^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0553741Z ^[[36;1m  alias log_error="echo \"ERROR:\""^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0553998Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0554177Z ^[[36;1mset -e^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0554363Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0554576Z ^[[36;1mCURL_RETRIES="${input_curl_retries:-6}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0554983Z ^[[36;1m# Retry options shared by every release download below. GitHub's release^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0555683Z ^[[36;1m# CDN intermittently returns transient HTTP 504s that can persist for^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0556209Z ^[[36;1m# ~15-20s, outlasting curl's default exponential backoff (~7s across 3^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0556699Z ^[[36;1m# retries). A fixed 5s delay with --retry-all-errors rides out those^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0557201Z ^[[36;1m# windows, while --retry-max-time 120 keeps a failing download bounded.^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0557804Z ^[[36;1mCURL_RETRY_OPTS=(--retry "${CURL_RETRIES}" --retry-delay 5 --retry-all-errors --retry-max-time 120)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0558294Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0558515Z ^[[36;1m# This function helps compare versions.^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0558861Z ^[[36;1m# Returns 0 if version1 >= version2, 1 otherwise.^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0559213Z ^[[36;1m# Usage: is_version_ge "3.0.0" "$version_num"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0559510Z ^[[36;1mis_version_ge() {^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0559818Z ^[[36;1m    [ "$(printf '%s\n' "$1" "$2" | sort -V | head -n1)" == "$1" ]^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0560153Z ^[[36;1m}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0560330Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0560598Z ^[[36;1m# Check for unsupported old versions (anything below v2.0.0)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0561000Z ^[[36;1mif [[ "${input_cosign_release}" != "main" ]]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0561377Z ^[[36;1m  # Extract version without 'v' prefix for comparison^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0561850Z ^[[36;1m  version_num="${input_cosign_release}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0562141Z ^[[36;1m  version_num="${version_num#v}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0562391Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0562593Z ^[[36;1m  # Check if version is less than v2.0.0^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0562921Z ^[[36;1m  if ! is_version_ge "2.0.0" "$version_num"; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0563334Z ^[[36;1m    log_error "cosign versions below v2.0.0 are no longer supported."^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0563782Z ^[[36;1m    log_error "Requested version: ${input_cosign_release}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0564163Z ^[[36;1m    log_error "Please use cosign v2.6.0 or later."^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0564650Z ^[[36;1m    log_error "See https://github.com/sigstore/cosign/releases for available versions."^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0565089Z ^[[36;1m    exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0565745Z ^[[36;1m  fi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0565944Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0566124Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0566316Z ^[[36;1mmkdir -p "${install_dir}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0566560Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0566791Z ^[[36;1mif [[ "${input_cosign_release}" == "main" ]]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0567221Z ^[[36;1m  log_info "installing cosign via 'go install' from its main version"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0567613Z ^[[36;1m  GOBIN=$(go env GOPATH)/bin^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0567949Z ^[[36;1m  go install github.com/sigstore/cosign/v3/cmd/cosign@main^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0568331Z ^[[36;1m  ln -s "$GOBIN/cosign" "${install_dir}/cosign"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0568632Z ^[[36;1m  exit 0^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0568824Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0568997Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0569177Z ^[[36;1mshaprog() {^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0569390Z ^[[36;1m  case ${runner_os} in^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0569624Z ^[[36;1m    Linux|linux)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0569876Z ^[[36;1m      sha256sum "$1" | cut -d' ' -f1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0570141Z ^[[36;1m      ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0570335Z ^[[36;1m    macOS|macos)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0570578Z ^[[36;1m      shasum -a256 "$1" | cut -d' ' -f1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0570846Z ^[[36;1m      ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0571045Z ^[[36;1m    Windows|windows)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0571667Z ^[[36;1m      powershell -command "(Get-FileHash \"$1\" -Algorithm SHA256 | Select-Object -ExpandProperty Hash).ToLower()"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0572182Z ^[[36;1m      ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0572367Z ^[[36;1m    *)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0572598Z ^[[36;1m      log_error "unsupported OS ${runner_os}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0572890Z ^[[36;1m      exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0573081Z ^[[36;1m      ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0573256Z ^[[36;1m  esac^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0573577Z ^[[36;1m}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0573749Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0574155Z ^[[36;1m## curl -sL https://github.com/sigstore/cosign/releases/download/v3.1.4/cosign_checksums.txt |\^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0574885Z ^[[36;1m##   gawk 'match($2,/^cosign-([[:alnum:]]+)-([[:alnum:]]+)(\.[[:alnum:]]+)?$/,a){printf "bootstrap_%s_%s_sha=\"%s\"\n",a[1],a[2],$1}' |\^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0575389Z ^[[36;1m##   LANG=C sort^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0575618Z ^[[36;1mbootstrap_version='v3.1.4'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0576090Z ^[[36;1mbootstrap_darwin_amd64_sha="9d1e4abe2b6be279ed0d2ff706fde1ccd738747c834e3e6d44039c238867334f"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0576765Z ^[[36;1mbootstrap_darwin_arm64_sha="9f9b8cd557cf2e5b3df3373a00baa005a86b02391e3e06dd0ce37b3a1533d3a4"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0577431Z ^[[36;1mbootstrap_linux_amd64_sha="424e2c97d0b45fd7a6b608a87f090f35633f4c23ece5f092d48bba11aaf4bbfa"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0578101Z ^[[36;1mbootstrap_linux_arm64_sha="ade83b7aac62e131cacfe96d958948b2150cc9efec46a570a2649b8e27dedad2"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0578753Z ^[[36;1mbootstrap_linux_arm_sha="09e77a313910cf5c4774508d85d017d9c60983f41bf657f83ecbd3892f7952cb"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0579412Z ^[[36;1mbootstrap_linux_ppc64le_sha="0887fca23319ea017cc827e6a845ba83722a36bf9e932f35c747ca83c14cec49"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0580078Z ^[[36;1mbootstrap_linux_riscv64_sha="24f3865df0fd9b055827b888d56e13583112ac7d4c87b45967af1f0febf35455"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0580739Z ^[[36;1mbootstrap_linux_s390x_sha="777978d576af893a3daf1fcf3b0e9178cebcbc083a669f6125b6c97b8e1fe433"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0581404Z ^[[36;1mbootstrap_windows_amd64_sha="cbe953787074611f1334cbf37dc1cf953995bb8c45398eb4fc7bb781d29c1f2a"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0582201Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0582409Z ^[[36;1mcosign_executable_name=cosign^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0582718Z ^[[36;1mbootstrap_executable_name=cosign-bootstrap^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0583000Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0583193Z ^[[36;1mtrap "popd >/dev/null" EXIT^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0583438Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0583630Z ^[[36;1mpushd "${install_dir}" > /dev/null^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0583887Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0584068Z ^[[36;1mcase ${runner_os} in^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0584478Z ^[[36;1m  Linux|linux)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0584705Z ^[[36;1m    case ${runner_arch} in^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0584946Z ^[[36;1m      X64|amd64)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0585207Z ^[[36;1m        bootstrap_filename='cosign-linux-amd64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0585557Z ^[[36;1m        bootstrap_sha=${bootstrap_linux_amd64_sha}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0585915Z ^[[36;1m        desired_cosign_filename='cosign-linux-amd64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0586214Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0586405Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0586580Z ^[[36;1m      ARM|arm)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0586830Z ^[[36;1m        bootstrap_filename='cosign-linux-arm'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0587168Z ^[[36;1m        bootstrap_sha=${bootstrap_linux_arm_sha}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0587510Z ^[[36;1m        desired_cosign_filename='cosign-linux-arm'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0587804Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0587992Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0588171Z ^[[36;1m      ARM64|arm64)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0588434Z ^[[36;1m        bootstrap_filename='cosign-linux-arm64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0588765Z ^[[36;1m        bootstrap_sha=${bootstrap_linux_arm64_sha}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0589112Z ^[[36;1m        desired_cosign_filename='cosign-linux-arm64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0589405Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0589593Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0589758Z ^[[36;1m      *)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0590018Z ^[[36;1m        log_error "unsupported architecture ${runner_arch}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0590338Z ^[[36;1m        exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0590534Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0590716Z ^[[36;1m    esac^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0590892Z ^[[36;1m    ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0591065Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0591237Z ^[[36;1m  macOS|macos)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0591801Z ^[[36;1m    case ${runner_arch} in^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0592059Z ^[[36;1m      X64|amd64)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0592319Z ^[[36;1m        bootstrap_filename='cosign-darwin-amd64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0592673Z ^[[36;1m        bootstrap_sha=${bootstrap_darwin_amd64_sha}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0593028Z ^[[36;1m        desired_cosign_filename='cosign-darwin-amd64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0593327Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0593511Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0593687Z ^[[36;1m      ARM64|arm64)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0593946Z ^[[36;1m        bootstrap_filename='cosign-darwin-arm64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0594282Z ^[[36;1m        bootstrap_sha=${bootstrap_darwin_arm64_sha}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0594677Z ^[[36;1m        desired_cosign_filename='cosign-darwin-arm64'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0594974Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0595158Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0595330Z ^[[36;1m      *)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0595589Z ^[[36;1m        log_error "unsupported architecture ${runner_arch}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0595908Z ^[[36;1m        exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0596104Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0596286Z ^[[36;1m    esac^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0596469Z ^[[36;1m    ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0596645Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0596824Z ^[[36;1m  Windows|windows)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0597050Z ^[[36;1m    case ${runner_arch} in^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0597290Z ^[[36;1m      X64|amd64)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0597558Z ^[[36;1m        bootstrap_filename='cosign-windows-amd64.exe'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0597915Z ^[[36;1m        bootstrap_sha=${bootstrap_windows_amd64_sha}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0598286Z ^[[36;1m        desired_cosign_filename='cosign-windows-amd64.exe'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0598645Z ^[[36;1m        cosign_executable_name=cosign.exe^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0598984Z ^[[36;1m        bootstrap_executable_name=cosign-bootstrap.exe^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0599287Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0599476Z ^[[36;1m      *)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0599730Z ^[[36;1m        log_error "unsupported architecture ${runner_arch}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0600041Z ^[[36;1m        exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0600237Z ^[[36;1m        ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0600562Z ^[[36;1m    esac^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0600739Z ^[[36;1m    ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0600914Z ^[[36;1m  *)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0601133Z ^[[36;1m    log_error "unsupported os ${runner_os}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0601407Z ^[[36;1m    exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0601696Z ^[[36;1m    ;;^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0601877Z ^[[36;1mesac^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0602050Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0602214Z ^[[36;1mSUDO=^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0602503Z ^[[36;1mif [[ "${input_use_sudo}" == "true" ]] && command -v sudo >/dev/null; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0602973Z ^[[36;1m  SUDO=sudo^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0603265Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0603642Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0604050Z ^[[36;1mexpected_bootstrap_version_digest=${bootstrap_sha}^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0605068Z ^[[36;1mlog_info "Downloading bootstrap version '${bootstrap_version}' of cosign to verify version to be installed...\n      https://github.com/sigstore/cosign/releases/download/${bootstrap_version}/${bootstrap_filename}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0606555Z ^[[36;1m$SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSL "https://github.com/sigstore/cosign/releases/download/${bootstrap_version}/${bootstrap_filename}" -o "${bootstrap_executable_name}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0607499Z ^[[36;1mshaBootstrap=$(shaprog "${bootstrap_executable_name}")^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0608074Z ^[[36;1mif [[ "$shaBootstrap" != "${expected_bootstrap_version_digest}" ]]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0636082Z ^[[36;1m  log_error "Unable to validate cosign version: '${input_cosign_release}'"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0636557Z ^[[36;1m  exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0636748Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0636987Z ^[[36;1m$SUDO chmod +x "${bootstrap_executable_name}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0637276Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0637591Z ^[[36;1m# If the bootstrap and specified `cosign` releases are the same, we're done.^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0638283Z ^[[36;1mif [[ "${input_cosign_release}" == "${bootstrap_version}" ]]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0638884Z ^[[36;1m  log_info "bootstrap version successfully verified and matches requested version so nothing else to do"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0639491Z ^[[36;1m  $SUDO mv "${bootstrap_executable_name}" "${cosign_executable_name}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0639848Z ^[[36;1m  exit 0^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0640029Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0640198Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0640435Z ^[[36;1msemver='^v([0-9]+\.){0,2}(\*|[0-9]+)(-?r?c?)(\.[0-9]+)$'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0640822Z ^[[36;1mif [[ "${input_cosign_release}" =~ $semver ]]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0641243Z ^[[36;1m  log_info "Custom cosign version '${input_cosign_release}' requested"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0641741Z ^[[36;1melse^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0642085Z ^[[36;1m  log_error "Unable to validate requested cosign version: '${input_cosign_release}'"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0642496Z ^[[36;1m  exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0642671Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0642836Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0643016Z ^[[36;1m# Download custom cosign^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0643828Z ^[[36;1mlog_info "Downloading platform-specific version '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${desired_cosign_filename}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0645145Z ^[[36;1m$SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSL "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${desired_cosign_filename}" -o "cosign_${input_cosign_release}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0645985Z ^[[36;1mshaCustom=$(shaprog "cosign_${input_cosign_release}");^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0646301Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0646502Z ^[[36;1m# same hash means it is the same release^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0646827Z ^[[36;1mif [[ "$shaCustom" != "$shaBootstrap" ]]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0647636Z ^[[36;1m  log_info "Downloading cosign public key '${input_cosign_release}' of cosign...\n    https://raw.githubusercontent.com/sigstore/cosign/${input_cosign_release}/release/release-cosign.pub"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0648852Z ^[[36;1m  RELEASE_COSIGN_PUB_KEY=https://raw.githubusercontent.com/sigstore/cosign/${input_cosign_release}/release/release-cosign.pub^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0649647Z ^[[36;1m  RELEASE_COSIGN_PUB_KEY_SHA='f4cea466e5e887a45da5031757fa1d32655d83420639dc1758749b744179f126'^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0650091Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0650335Z ^[[36;1m  log_info "Verifying public key matches expected value"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0650796Z ^[[36;1m  $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSL "$RELEASE_COSIGN_PUB_KEY" -o public.key^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0651222Z ^[[36;1m  sha_fetched_key=$(shaprog public.key)^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0651709Z ^[[36;1m  if [[ "$sha_fetched_key" != "$RELEASE_COSIGN_PUB_KEY_SHA" ]]; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0652179Z ^[[36;1m    log_error "Fetched public key does not match expected digest, exiting"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0652560Z ^[[36;1m    exit 1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0652755Z ^[[36;1m  fi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0652936Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0653156Z ^[[36;1m  if is_version_ge "3.0.1" "$version_num"; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0653537Z ^[[36;1m    # we're trying to get something greater than or equal to v3.0.1^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0653987Z ^[[36;1m    keyless_signature_file=${desired_cosign_filename}.sigstore.json^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0654989Z ^[[36;1m    log_info "Downloading keyless verification bundle for platform-specific '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${keyless_signature_file}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0656273Z ^[[36;1m    $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSLO "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${keyless_signature_file}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0656896Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0657255Z ^[[36;1m    log_info "Using bootstrap cosign to verify keyless signature of desired cosign version"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0658560Z ^[[36;1m    "./${bootstrap_executable_name}" verify-blob --certificate-identity=keyless@projectsigstore.iam.gserviceaccount.com --certificate-oidc-issuer=https://accounts.google.com --bundle "${keyless_signature_file}" "cosign_${input_cosign_release}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0659557Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0659772Z ^[[36;1m    if is_version_ge "3.0.3" "$version_num"; then^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0660162Z ^[[36;1m      # we're trying to get something greater than or equal to v3.0.3^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0660616Z ^[[36;1m      kms_signature_file=${desired_cosign_filename}-kms.sigstore.json^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0661848Z ^[[36;1m      log_info "Downloading KMS verification bundle for platform-specific '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${kms_signature_file}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0663126Z ^[[36;1m      $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSLO "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${kms_signature_file}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0663749Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0664083Z ^[[36;1m      log_info "Using bootstrap cosign to verify signature of desired cosign version"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0664804Z ^[[36;1m      "./${bootstrap_executable_name}" verify-blob --key public.key --bundle "${kms_signature_file}" "cosign_${input_cosign_release}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0665354Z ^[[36;1m    fi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0665534Z ^[[36;1m  else^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0665769Z ^[[36;1m    signature_file=${desired_cosign_filename}.sig^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0666657Z ^[[36;1m    log_info "Downloading detached signature for platform-specific '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${signature_file}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0667823Z ^[[36;1m    $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSLO "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${signature_file}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0668415Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0668741Z ^[[36;1m    log_info "Using bootstrap cosign to verify signature of desired cosign version"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0669603Z ^[[36;1m    "./${bootstrap_executable_name}" verify-blob --key public.key --signature "${signature_file}" "cosign_${input_cosign_release}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0670155Z ^[[36;1m  fi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0670328Z ^[[36;1m^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0670613Z ^[[36;1m  $SUDO mv "cosign_${input_cosign_release}" "${cosign_executable_name}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0671019Z ^[[36;1m  $SUDO chmod +x "${cosign_executable_name}"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0671463Z ^[[36;1m  # best-effort: on Windows the just-run bootstrap binary may still be locked briefly^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0672400Z ^[[36;1m  $SUDO rm -f "${bootstrap_executable_name}" || log_info "Unable to remove ${bootstrap_executable_name}, leaving it in place"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0672962Z ^[[36;1m  log_info "Installation complete!"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0673234Z ^[[36;1mfi^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0713838Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0714179Z env:
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0714362Z   REGISTRY: ghcr.io
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0714681Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0715070Z   input_cosign_release: v3.1.4
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0715320Z   input_install_dir: $HOME/.cosign
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0715563Z   input_use_sudo: false
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0715771Z   input_curl_retries: 6
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0715970Z   runner_arch: X64
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0716164Z   runner_os: Linux
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0716353Z ##[endgroup]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0835981Z ^[[1;32mINFO^[[0m: Downloading bootstrap version 'v3.1.4' of cosign to verify version to be installed...
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.0836900Z       https://github.com/sigstore/cosign/releases/download/v3.1.4/cosign-linux-amd64
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.6917814Z ^[[1;32mINFO^[[0m: bootstrap version successfully verified and matches requested version so nothing else to do
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.6948539Z ##[end-action id=__sigstore_cosign-installer.__run;outcome=success;conclusion=success;duration_ms=642]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.6953075Z ##[start-action display=Run envsubst <<<"${input_install_dir}" >> "$GITHUB_PATH";id=__sigstore_cosign-installer.__run_2]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.6983767Z ##[group]Run envsubst <<<"${input_install_dir}" >> "$GITHUB_PATH"
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.6984210Z ^[[36;1menvsubst <<<"${input_install_dir}" >> "$GITHUB_PATH"^[[0m
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7025151Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7025503Z env:
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7025690Z   REGISTRY: ghcr.io
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7026025Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7026416Z   input_install_dir: $HOME/.cosign
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7026668Z ##[endgroup]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7105962Z ##[end-action id=__sigstore_cosign-installer.__run_2;outcome=success;conclusion=success;duration_ms=15]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7109070Z ##[start-action display=Run $install_dir = $ExecutionContext.InvokeCommand.ExpandString("${env:input_install_dir}");id=__sigstore_cosign-installer.__run_3]
+Build Sign and Attest	Install Cosign	2026-12-04T11:21:38.7114279Z ##[end-action id=__sigstore_cosign-installer.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+Build Sign and Attest	Sign image by digest	﻿2026-12-04T11:21:38.7147502Z ##[group]Run cosign sign --yes "${IMAGE}@${DIGEST}"
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7147910Z ^[[36;1mcosign sign --yes "${IMAGE}@${DIGEST}"^[[0m
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7189539Z shell: /usr/bin/bash -e {0}
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7189790Z env:
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7189978Z   REGISTRY: ghcr.io
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7190304Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7190789Z   IMAGE: ghcr.io/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7191309Z   DIGEST: sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:38.7192024Z ##[endgroup]
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4261868Z 
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4263634Z 	The sigstore service, hosted by sigstore a Series of LF Projects, LLC, is provided pursuant to the Hosted Project Tools Terms of Use, available at https://lfprojects.org/policies/hosted-project-tools-terms-of-use/.
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4265454Z 	Note that if your submission includes personal data associated with this signed artifact, it will be part of an immutable record.
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4266489Z 	This may include the email address associated with the account with which you authenticate your contractual Agreement.
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4268421Z 	This information will be used for signing this artifact and will be stored in public transparency logs and cannot be removed later, and is subject to the Immutable Record notice at https://lfprojects.org/policies/hosted-project-tools-immutable-records/.
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4270114Z 
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4271224Z By typing 'y', you attest that (1) you are not submitting the personal data of any other person; and (2) you understand and agree to the statement and the Agreement terms at the URLs listed above.
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4272875Z Generating ephemeral keys...
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:39.4953148Z Signing artifact...
+Build Sign and Attest	Sign image by digest	2026-12-04T11:21:45.6653769Z Pushing signature to: ghcr.io/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Generate signed build provenance	﻿2026-12-04T11:21:48.9629720Z ##[group]Run actions/attest@v4
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9630015Z with:
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9630358Z   subject-name: ghcr.io/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9630940Z   subject-digest: sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9631393Z   push-to-registry: true
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9631965Z   create-storage-record: false
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9632254Z   show-summary: true
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9634800Z   github-token: ***
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9634998Z env:
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9635173Z   REGISTRY: ghcr.io
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9635474Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:48.9635831Z ##[endgroup]
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:21:49.1352155Z Attestation type: Build Provenance
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6110578Z Attestation created for ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6113615Z ##[group]^[[36mAttestation signed using certificate from Public Good Sigstore instance^[[39m
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6114491Z -----BEGIN CERTIFICATE-----
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6114952Z MIIIMDCCB7WgAwIBAgIUNylxcG8LWP3IJDJYAhwyg2SpNoUwCgYIKoZIzj0EAwMw
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6115577Z NzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRl
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6116191Z cm1lZGlhdGUwHhcNMjYxMjA0MTEyMTQ5WhcNMjYxMjA0MTEzMTQ5WjAAMFkwEwYH
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6116793Z KoZIzj0CAQYIKoZIzj0DAQcDQgAEuwv7iUZz4nwK8wW88vILNOBZgFNW1bdLlZor
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6117381Z 9b6eVz2n2LtSiok0nI9J0Y+4w2yMImharkARhG8VcyWDbAHIfaOCBtQwggbQMA4G
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6117980Z A1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6118563Z 0+nPViQRlvmo2OkoVaLGLhhkPzCBlAYDVR0RAQH/BIGJMIGGhoGDaHR0cHM6Ly9n
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6119168Z aXRodWIuY29tL3l1c3VmY2FuNjUvY29udGFpbmVyLXN1cHBseS1jaGFpbi1zZWN1
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6119795Z cml0eS1leHBlcmltZW50Ly5naXRodWIvd29ya2Zsb3dzL3JlbGVhc2Utc291cmNl
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6120395Z LWd1YXJkLnltbEByZWZzL2hlYWRzL21haW4wOQYKKwYBBAGDvzABAQQraHR0cHM6
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6121002Z Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTAfBgorBgEEAYO/
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6121795Z MAECBBF3b3JrZmxvd19kaXNwYXRjaDA2BgorBgEEAYO/MAEDBChkNGVkOTYxN2Vi
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6122403Z ODZhZjJhNTg4NTkwY2UzMjA0NjQ2MDY1YjdjZWJkMCQGCisGAQQBg78wAQQEFlNv
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6123008Z dXJjZS1HdWFyZGVkIFJlbGVhc2UwQwYKKwYBBAGDvzABBQQ1eXVzdWZjYW42NS9j
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6123513Z b250YWluZXItc3VwcGx5LWNoYWluLXNlY3VyaXR5LWV4cGVyaW1lbnQwHQYKKwYB
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6124009Z BAGDvzABBgQPcmVmcy9oZWFkcy9tYWluMDsGCisGAQQBg78wAQgELQwraHR0cHM6
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6124498Z Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTCBlQYKKwYBBAGD
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6124978Z vzABCQSBhgyBg2h0dHBzOi8vZ2l0aHViLmNvbS95dXN1ZmNhbjY1L2NvbnRhaW5l
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6125474Z ci1zdXBwbHktY2hhaW4tc2VjdXJpdHktZXhwZXJpbWVudC8uZ2l0aHViL3dvcmtm
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6125962Z bG93cy9yZWxlYXNlLXNvdXJjZS1ndWFyZC55bWxAcmVmcy9oZWFkcy9tYWluMDgG
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6126452Z CisGAQQBg78wAQoEKgwoZDRlZDk2MTdlYjg2YWYyYTU4ODU5MGNlMzIwNDY0NjA2
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6126931Z NWI3Y2ViZDAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwWAYKKwYBBAGD
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6127406Z vzABDARKDEhodHRwczovL2dpdGh1Yi5jb20veXVzdWZjYW42NS9jb250YWluZXIt
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6127909Z c3VwcGx5LWNoYWluLXNlY3VyaXR5LWV4cGVyaW1lbnQwOAYKKwYBBAGDvzABDQQq
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6128401Z DChkNGVkOTYxN2ViODZhZjJhNTg4NTkwY2UzMjA0NjQ2MDY1YjdjZWJkMB8GCisG
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6128891Z AQQBg78wAQ4EEQwPcmVmcy9oZWFkcy9tYWluMBoGCisGAQQBg78wAQ8EDAwKMTQ4
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6129366Z MjM5MDcyMzAtBgorBgEEAYO/MAEQBB8MHWh0dHBzOi8vZ2l0aHViLmNvbS95dXN1
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6129841Z ZmNhbjY1MBkGCisGAQQBg78wAREECwwJMTAwMzM5ODUxMIGVBgorBgEEAYO/MAES
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6130326Z BIGGDIGDaHR0cHM6Ly9naXRodWIuY29tL3l1c3VmY2FuNjUvY29udGFpbmVyLXN1
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6130811Z cHBseS1jaGFpbi1zZWN1cml0eS1leHBlcmltZW50Ly5naXRodWIvd29ya2Zsb3dz
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6131288Z L3JlbGVhc2Utc291cmNlLWd1YXJkLnltbEByZWZzL2hlYWRzL21haW4wOAYKKwYB
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6132446Z BAGDvzABEwQqDChkNGVkOTYxN2ViODZhZjJhNTg4NTkwY2UzMjA0NjQ2MDY1Yjdj
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6132943Z ZWJkMCEGCisGAQQBg78wARQEEwwRd29ya2Zsb3dfZGlzcGF0Y2gwfAYKKwYBBAGD
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6133434Z vzABFQRuDGxodHRwczovL2dpdGh1Yi5jb20veXVzdWZjYW42NS9jb250YWluZXIt
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6134126Z c3VwcGx5LWNoYWluLXNlY3VyaXR5LWV4cGVyaW1lbnQvYWN0aW9ucy9ydW5zLzQ3
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6134859Z MzI0NDU2OTk0L2F0dGVtcHRzLzEwFgYKKwYBBAGDvzABFgQIDAZwdWJsaWMwcwYK
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6135359Z KwYBBAGDvzABGARlDGNyZXBvOnl1c3VmY2FuNjVAMTAwMzM5ODUxL2NvbnRhaW5l
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6135856Z ci1zdXBwbHktY2hhaW4tc2VjdXJpdHktZXhwZXJpbWVudEAxNDgyMzkwNzIzOnJl
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6136343Z ZjpyZWZzL2hlYWRzL21haW4wgYkGCisGAQQB1nkCBAIEewR5AHcAdQDdPTBqxscR
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6137022Z MmMZHhyZZzcCokpeuN48rf+HinKALynujgAAAaJAyf+cAAAEAwBGMEQCICPHeY1W
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6137496Z qSlPhCkjYhBdNyhxfQvepfprWDL/v243urSDAiAtsFsVGoIRLzFfO2i62EPNvP6k
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6137963Z 9LtvDe6906f/GKB6PzAKBggqhkjOPQQDAwNpADBmAjEAtHoP6CnlseXaTffB8Dls
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6138465Z QgTpgS5HwPqs5XPQCjFIbV6THZxhp7XNk4wPehDN4JCxAjEAxFFgphSFWaefHpWK
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6138893Z 8bwJR6j6cuO9GkESGgqJSXlrIvo1pwJVICBJLzCZjDfoZYkH
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6139218Z -----END CERTIFICATE-----
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6139368Z 
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6139665Z ##[endgroup]
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6140065Z ^[[36mAttestation signature uploaded to Rekor transparency log^[[39m
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6140501Z https://search.sigstore.dev?logIndex=4251673529
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6140885Z ^[[36mAttestation uploaded to repository^[[39m
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6141387Z https://github.com/yusufcan65/container-supply-chain-security-experiment/attestations/76335200
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6142100Z ^[[36mAttestation uploaded to registry^[[39m
+Build Sign and Attest	Generate signed build provenance	2026-12-04T11:22:06.6142749Z ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:0a11a4ae83f777123a5b1258c6853f6841da6ac4e0e8ccab45c167c681260c1b
+Build Sign and Attest	Record release metadata	﻿2026-12-04T11:22:06.6292254Z ##[group]Run echo "Repository: ${GITHUB_REPOSITORY}"
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6292696Z ^[[36;1mecho "Repository: ${GITHUB_REPOSITORY}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6293013Z ^[[36;1mecho "Commit: ${GITHUB_SHA}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6293306Z ^[[36;1mecho "Workflow: ${GITHUB_WORKFLOW}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6293593Z ^[[36;1mecho "Run ID: ${GITHUB_RUN_ID}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6293891Z ^[[36;1mecho "Run attempt: ${GITHUB_RUN_ATTEMPT}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6294233Z ^[[36;1mecho "Omit SLSA provenance: ${OMIT_PROVENANCE}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6294554Z ^[[36;1mecho "Image: ${IMAGE}@${DIGEST}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6294805Z ^[[36;1m^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6294983Z ^[[36;1m{^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6295181Z ^[[36;1m  echo "## Release build metadata"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6295463Z ^[[36;1m  echo "Commit: ${GITHUB_SHA}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6295756Z ^[[36;1m  echo "Run ID: ${GITHUB_RUN_ID}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6296076Z ^[[36;1m  echo "Omit SLSA provenance: ${OMIT_PROVENANCE}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6296400Z ^[[36;1m  echo "Image: ${IMAGE}@${DIGEST}"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6296703Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6338070Z shell: /usr/bin/bash -e {0}
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6338320Z env:
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6338508Z   REGISTRY: ghcr.io
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6338837Z   IMAGE_NAME: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6339333Z   IMAGE: ghcr.io/yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6339843Z   DIGEST: sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6340241Z   OMIT_PROVENANCE: false
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6340458Z ##[endgroup]
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6398727Z Repository: yusufcan65/container-supply-chain-security-experiment
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6399448Z Commit: d4ed9617eb86af2a588590ce3204646065b7cebd
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6399980Z Workflow: Source-Guarded Release
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6400386Z Run ID: 47324456994
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6400714Z Run attempt: 1
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6401054Z Omit SLSA provenance: false
+Build Sign and Attest	Record release metadata	2026-12-04T11:22:06.6402538Z Image: ghcr.io/yusufcan65/container-supply-chain-security-experiment@sha256:a256533e8f5d9fa29b5381857a4e06a8154507f02b02f3e1c1f449a617920861
+Build Sign and Attest	Post Build and push image	﻿2026-12-04T11:22:06.6505979Z Post job cleanup.
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:06.8934133Z ##[group]Generating build summary
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:06.8939399Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-7asBpc/export
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:06.8953070Z (node:3092) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:06.8953871Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.1153997Z [command]/usr/bin/docker buildx history export --builder builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2 --output /home/runner/work/_temp/docker-actions-toolkit-7asBpc/export/yusufcan65~container-supply-chain-security-experiment~08BVO7.dockerbuild 08bvo72jkkrnt4oslb1tzb4gj --finalize
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.2608106Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-7asBpc/export/yusufcan65~container-supply-chain-security-experiment~08BVO7.dockerbuild (33.46 KB)
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.2638850Z Uploading yusufcan65~container-supply-chain-security-experiment~08BVO7.dockerbuild to blob storage
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.4643004Z Beginning upload of artifact content to blob storage
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.4732304Z (node:3092) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.4741407Z Uploaded bytes 34268
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.5026224Z Finished uploading artifact content to blob storage!
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.5030589Z SHA256 hash of uploaded artifact is ad64b81c8930992f50f7340e031a733ef0bf7ca6b137175ae5c1a2d904d50faa
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.5032065Z Finalizing artifact upload
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8559707Z Artifact successfully finalized (15835202478)
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8562058Z Artifact download URL: https://github.com/yusufcan65/container-supply-chain-security-experiment/actions/runs/47324456994/artifacts/15835202478
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8591894Z Writing summary
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8605035Z ##[endgroup]
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8605929Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-L9NqBa
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8609256Z ##[endgroup]
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8609862Z ##[group]Post cache
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8611061Z State not set
+Build Sign and Attest	Post Build and push image	2026-12-04T11:22:07.8611934Z ##[endgroup]
+Build Sign and Attest	Post Log in to GHCR	﻿2026-12-04T11:22:07.8779137Z Post job cleanup.
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.1956005Z ##[group]Logout from ghcr.io
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.1979711Z (node:3240) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.1981134Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.2021710Z [command]/usr/bin/docker logout ghcr.io
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.2194335Z Removing login credentials for ghcr.io
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.2236112Z ##[endgroup]
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.2236993Z ##[group]Post cache
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.2238259Z State not set
+Build Sign and Attest	Post Log in to GHCR	2026-12-04T11:22:08.2238945Z ##[endgroup]
+Build Sign and Attest	Post Set up Docker Buildx	﻿2026-12-04T11:22:08.2492436Z Post job cleanup.
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:08.5116062Z ##[group]Removing builder
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:08.5124123Z (node:3260) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:08.5125466Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:08.6465354Z [command]/usr/bin/docker buildx rm builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:09.0943588Z builder-8d3f64e4-749e-4f10-ba61-9a16e98dbdc2 removed
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:09.0993847Z ##[endgroup]
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:09.0994525Z ##[group]Cleaning up certificates
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:09.1002824Z ##[endgroup]
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:09.1003501Z ##[group]Post cache
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:09.1003884Z State not set
+Build Sign and Attest	Post Set up Docker Buildx	2026-12-04T11:22:09.1004448Z ##[endgroup]
+Build Sign and Attest	Post Checkout source	﻿2026-12-04T11:22:09.1178390Z Post job cleanup.
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2128029Z [command]/usr/bin/git version
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2174270Z git version 2.56.1
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2216220Z Temporarily overriding HOME='/home/runner/work/_temp/449791ab-c808-4391-a690-fd389dc96957' before making global git config changes
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2217916Z Adding repository directory to the temporary git global config as a safe directory
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2222658Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/container-supply-chain-security-experiment/container-supply-chain-security-experiment
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2266456Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2306218Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2609370Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2641945Z http.https://github.com/.extraheader
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2658072Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2700431Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.2988646Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build Sign and Attest	Post Checkout source	2026-12-04T11:22:09.3034794Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build Sign and Attest	Complete job	﻿2026-12-04T11:22:09.3449831Z Cleaning up orphan processes
+Build Sign and Attest	Complete job	2026-12-04T11:22:09.3848213Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

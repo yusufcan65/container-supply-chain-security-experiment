@@ -1,0 +1,36 @@
+
+X main Source-Guarded Release · 47324803393
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+X Build Sign and Attest in 7s (ID 145013097624)
+  ✓ Set up job
+  ✓ Checkout source
+  ✓ Record checked-out source commit
+  X Verify source commit integrity
+  - Set up Docker Buildx
+  - Log in to GHCR
+  - Build and push image
+  - Install Cosign
+  - Sign image by digest
+  - Generate signed build provenance
+  - Record release metadata
+  ✓ Post Checkout source
+  ✓ Complete job
+
+ANNOTATIONS
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Build Sign and Attest: .github#2
+
+X Process completed with exit code 1.
+Build Sign and Attest: .github#24
+
+X Checked-out source does not match the workflow commit
+Build Sign and Attest: .github#23
+
+X Source integrity verification failed
+Build Sign and Attest: .github#22
+
+
+To see what failed, try: gh run view 47324803393 --log-failed
+View this run on GitHub: https://github.com/yusufcan65/container-supply-chain-security-experiment/actions/runs/47324803393
