@@ -1,0 +1,54 @@
+
+apiVersion: policies.kyverno.io/v1
+kind: NamespacedImageValidatingPolicy
+
+metadata:
+  name: s1-l2-tag-resolution
+  namespace: signature-lab
+
+spec:
+  validationActions:
+    - Deny
+
+  failurePolicy: Fail
+
+  webhookConfiguration:
+    timeoutSeconds: 30
+
+  evaluation:
+    background:
+      enabled: false
+
+  matchConstraints:
+    resourceRules:
+      - apiGroups:
+          - ""
+        apiVersions:
+          - v1
+        operations:
+          - CREATE
+        resources:
+          - pods
+
+  matchImageReferences:
+    - glob: "ghcr.io/yusufcan65/container-supply-chain-security-experiment*"
+
+  validationConfigurations:
+    mutateDigest: true
+    required: true
+    verifyDigest: true
+
+  attestors:
+    - name: githubActions
+      cosign:
+        keyless:
+          identities:
+            - issuer: "https://token.actions.githubusercontent.com"
+              subjectRegExp: "^https://github\\.com/yusufcan65/container-supply-chain-security-experiment/\\.github/workflows/release\\.yml@refs/heads/main$"
+
+  validations:
+    - expression: >-
+        images.containers.map(image,
+          verifyImageSignatures(image, [attestors.githubActions])
+        ).all(result, result > 0)
+      message: "L2: Image signature or authorized signer verification failed"
